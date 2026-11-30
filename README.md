@@ -8,6 +8,7 @@ The core architecture has close published precedents. See `docs/PRIOR_ART_REVIEW
 
 - `cad/optical_cassette.scad`: parametric cuvette cradle, dark sleeve, and interchangeable detector plates.
 - `cad/buoy_deck.scad`: parametric twin-float deck, float straps, and tether point.
+- `cad/circular_platform.scad`: circular-float layout based on the student's sketch; preferred deployment concept pending hardware dimensions. See `docs/CIRCULAR_PLATFORM.md`.
 - `hardware/bom.csv`: provisional hardware and measurements needed before ordering.
 - `docs/FORM_CHECKLIST.md`: 2027 official forms and approval decision.
 - `docs/BUILD_LOG.md`: dated work and decisions. Keep your own research notebook separately.
