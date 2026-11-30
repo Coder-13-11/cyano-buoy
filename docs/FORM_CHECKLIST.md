@@ -25,7 +25,15 @@ Print conditionally:
 
 For **uncultured** water from a normal lake and an optical measurement, ISEF's FAQ says environmental water is not a potentially hazardous biological-agent study solely because the water may contain microbes. It specifically says to complete Form 3 for safe handling and disposal: https://www.societyforscience.org/isef/international-rules/faq/
 
-Thus, under international rules, prior biological-agent SRC approval is **not normally required** for this narrow plan. All projects still receive final affiliated-fair SRC approval on Form 1B before competition. Hillsborough may apply stricter local rules; the adult sponsor and local SRC must confirm the classification and any local prior-approval requirement before project data collection.
+Thus, under international rules, prior biological-agent SRC approval is **not normally required** for this narrow plan. All projects still receive final affiliated-fair SRC approval on Form 1B before competition. **Hillsborough's 2026–27 timeline explicitly requires SRC preapproval for hazardous chemicals, activities, and devices.** Because field water work with a buoy may be classified in that category, treat prior SRC approval as potentially required until the school STEM-fair contact/SRC classifies the exact plan. Do not assume Form 3 alone clears field deployment.
+
+Current Hillsborough secondary timeline: https://www.hillsboroughschools.org/o/hcps/page/stem-fair-grades-6-12-timeline
+
+Current local SRC preapproval page: https://sites.google.com/view/hillsborough-stem-fair/src-pre-approval-hrsef
+
+Direct local SRC request form (online Google Form, not a printable PDF): https://docs.google.com/forms/d/e/1FAIpQLSdr0w7krV_ZzzESZe29Wk7ruKvxsrcbr3O73w8t4ioC1X-f9g/viewform
+
+The current local instructions require the research plan to be uploaded as a PDF through that form and an email alert to hillsboroughstemfair@gmail.com. The student/adult sponsor must submit the actual plan; neither the repository nor an unsigned PDF constitutes approval.
 
 Do not culture microorganisms. Do not sample a known active HAB; the 2027 modifications prohibit students from collecting water during an active HAB: https://sspcdn.blob.core.windows.net/files/Documents/SEP/ISEF/2027/Rules/FINAL-Rule-Modifications-for-2026-27.pdf
 
@@ -39,4 +47,4 @@ The student must write the initial research plan in their own words. ISEF's AI-u
 
 ## Local deadline
 
-Hillsborough's 2026–27 STEM Fair page lists a secondary-division timeline and a February 17, 2027 regional fair: https://www.hillsboroughschools.org/page/stem-fair . Confirm the **school fair, registration, and local SRC submission dates now** with your school STEM-fair contact. Earlier Hillsborough timelines put school selection in December, so a January poster target may be too late for the school selection stage. This is a warning based on prior-year timing, not a verified 2026–27 deadline.
+Hillsborough's **current 2026–27 secondary timeline** says schools should hold their fair and select finalists **before December 18, 2026**. Final paperwork uploads are due **January 11, 2027**; screening starts January 12. Regional judging is **February 17, 2027**. Ask your school STEM-fair contact for your school's own earlier deadline immediately. A poster first printed in January may be too late for the school fair.
