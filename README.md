@@ -1,6 +1,8 @@
 # Cyano Buoy — working prototype
 
-A portable instrument to compare an optical signal associated with cyanobacteria at four lake sites. The buoy is carried between sites; it does not forecast blooms or identify toxins. The optical detector remains a design choice until a bench test compares a camera with a photodiode using the same light source, filter, and water samples.
+A portable instrument for evaluating pigment fluorescence measurements under controlled conditions. A tethered floating platform and up to four lake sites are conditional extensions after the bench instrument passes validation and field approvals are complete. The project does not forecast blooms or identify toxins. The optical detector remains a design choice until bench measurements establish usable signal and noise.
+
+The core architecture has close published precedents. See `docs/PRIOR_ART_REVIEW.md`. Original work must come from the student's measured design decisions, testing, analysis and iteration. A different hull or a local lake alone does not establish novelty.
 
 ## Current design
 
