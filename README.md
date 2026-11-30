@@ -6,10 +6,13 @@ The core architecture has close published precedents. See `docs/PRIOR_ART_REVIEW
 
 ## Current design
 
+- `docs/PROTOTYPE_V1_DESIGN.md`: current compact prototype proposal, packaging, water path, power and acceptance checks.
+- `docs/PROTOTYPE_V1_BUILD_PLAN.md`: staged fabrication and commissioning sequence.
+- `cad/prototype_v1_layout.scad`: compiled 360 mm ring layout with two deck panels, splice, feet and fit coupon. Case volumes are keep-out envelopes; hardware-specific mounts and seals remain unfinished.
+- `hardware/prototype_v1_bom.csv` and `hardware/prototype_v1_mass_budget.csv`: current platform components and mass allowances.
 - `cad/optical_cassette.scad`: parametric cuvette cradle, dark sleeve, and interchangeable detector plates.
-- `cad/buoy_deck.scad`: parametric twin-float deck, float straps, and tether point.
-- `cad/circular_platform.scad`: circular-float layout based on the student's sketch; preferred deployment concept pending hardware dimensions. See `docs/CIRCULAR_PLATFORM.md`.
-- `hardware/bom.csv`: provisional hardware and measurements needed before ordering.
+- `cad/buoy_deck.scad` and `cad/circular_platform.scad`: historical twin-float and 300 mm ring concepts, retained for the design record.
+- `hardware/bom.csv`: original provisional sensor/system list; use the v1 files for the current platform.
 - `docs/FORM_CHECKLIST.md`: 2027 official forms and approval decision.
 - `docs/BUILD_LOG.md`: dated work and decisions. Keep your own research notebook separately.
 - `docs/AI_DISCLOSURE.md`: AI contribution record for ISEF and Hack Club.

@@ -16,3 +16,13 @@ Record each build session, measurement, failed test, design change, mentor help,
 - Student supplied a circular float sketch with four supports and central camera/sensor.
 - Codex generated a circular-platform layout study and explanatory schematic, preserving a removable sensor unit. Proposed keeping the measurement in a fixed dark chamber instead of illuminating open lake water.
 - Added preliminary geometric displacement calculation. No fabrication, loaded flotation test, or sensor test was performed. OpenSCAD compilation remains outstanding.
+
+## 2026-11-29 — compact prototype design, AI-assisted work
+
+- Student confirmed Print Legion fabrication and compact packaging; no suitable existing hardware is owned.
+- Proposed a 360/180/60 mm foam ring, split printed deck, separate dry/wet modules and 2 kg gross design limit. Created engineering design, build sequence, BOM and mass allowances.
+- Compiled the new assembly and five part selections with official OpenSCAD WebAssembly 2025.03.25. Exported closed STL meshes for checks, not fabrication release. Each deck panel is 160 x 160 x 10 mm.
+- Generated the v1 illustration from the compiled assembly mesh with a Python/Pillow projection. Simple box solids are component keep-out volumes, not finished enclosures.
+- Independent builder check added deck proof loading and pump-off water-retention checks to the proposed commissioning plan.
+- Reviewed Print Legion's current PETG/PLA and $50/kg plus shipping guidance. Delivery, matched printer and actual slicer mass remain unconfirmed.
+- No physical build, flotation, waterproofing or sensor validation has occurred in this session.
