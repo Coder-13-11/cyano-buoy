@@ -3,3 +3,10 @@
 *.3mf
 *.gcode
 __pycache__/
+
+!cad/reader/Print/*.stl
+!cad/reader/*.3mf
+*.kicad_pro.lck
+*.kicad_sch.lck
+*.kicad_pcb.lck
+*-backups/

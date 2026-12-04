@@ -1,0 +1,25 @@
+CYANO V1   /   Compact benchtop optical reader
+78 x 54 x 57.4 mm closed • dimensions in millimeters
+
+PRINT FIRST
+Slice Print/00_Fit_gauge.stl at 100%. Use the same printer, filament and settings planned for the case. With the tall section on the right, the low deck has a 13.1 square cuvette opening and a 3.8 x 13.4 glass slot. The horizontal passages in the tall section check the 5.6 square LED barrel pocket and the 6.4 x 5.1 detector pocket. Check the glass over a soft pad, as the gauge openings go all the way through. The production head has stops. Confirm the parts slide freely without forcing glass. Use a measured XY hole correction or adjust the specific pocket if necessary. Avoid scaling the entire instrument.
+
+PRINT THE CASE
+Load CyanoV1-Plate.3mf as a model in the slicer. It contains all four parts laid flat and separated. Alternatively slice one each of STLs 01 through 04. The STEP shows the assembled position for CAD. Use the provided plate or oriented STLs for printing.
+
+Starting profile for opaque black PLA
+• 0.4 mm nozzle, 0.20 mm layers, four walls, five top and bottom layers, 20–25% infill.
+• Base open side up, optical head well up, keeper on its broad side, hood exterior roof down. Keep the supplied orientations.
+• Use bridging on the 19 mm USB opening. If your printer struggles with bridges, support only that opening from the bed. Keep support out of the optical tunnels, glass slot and cuvette well.
+• Inspect the slice preview for open channels and a continuous roof. Remove strings and edge burrs before fitting optics. Black filament can still transmit light. Check with the room-light test.
+
+ASSEMBLE
+Orient the base with the USB opening on the right, near you. The optical head fits between the low rails on the left. Install the optics and prewire the short leads before lowering the head into place.
+1. Insert the 5 mm Kingbright WP7113SYCK LED in the front square recess, lens toward the cuvette. Leave its flange outside the head. Insert the BPW34 from the right with its active face toward the cuvette, long side horizontal. Secure the backs and shade the edges with opaque tape, without covering the sensing faces. Route insulated leads away from the hood skirt.
+2. Slide the 12.5 mm diameter, 3 mm thick RG630 disc vertically into the narrow slot. The flat glass faces point toward the detector and well. Lower the keeper with its 12.8 mm dimension along the slot and its 3.2 mm dimension across the slot. A small strip of thin opaque tape across the slot retains the keeper. Keep the cuvette opening clear.
+3. Seat the head flat on the floor. Use a removable thin shim at a locator if necessary. Mount a trimmed 32 x 45 mm perfboard on the two raised pads at right with thin insulating mounting tape. Keep solder joints clear of the pads. Place the XIAO at the front right facing the cable port. Align the connector with the USB plug before pressing the tape down. Mount the ADS1115 at the back and the amplifier near the detector. Check the cable and wire bends before closing. These are universal flat mounting pads for a hand-wired board. The board layout is up to the builder.
+4. Use one four-clear-face, 12.5 x 12.5 x 45 mm cuvette. Mark its orientation and insert it fully. The beam crosses 15 mm above the seat. Allow up to 16 x 16 mm cap width and 49.5 mm capped height measured from the cuvette bottom. Use the hood with its internal square shade over the cuvette. The lid lifts off to change samples. For a loose fit, shim one skirt edge with a small strip of tape.
+5. With the lid seated, compare covered-detector, clear blank and known pigment readings. Check the blank under different room lighting. Seal stray-light paths at the LED, detector, controller lights or seam as needed. This is a dry bench housing. Keep liquid inside the cuvette and off the electronics.
+
+VERIFICATION AND LIMITS
+The CAD solid volumes were checked for mutual interference. Nominal envelopes were checked for the cuvette, cap, filter, LED, photodiode, board, XIAO, ADC, amplifier and USB plug, plus clear beam paths. Physical tolerances, cap variations, cable overmolds, wire routing and optical performance require a real fit test. Onshape contains four imported solid bodies. The original concept is in Part Studio 1.
