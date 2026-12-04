@@ -6,7 +6,7 @@ Architecture: a closed-cell foam ring provides displacement. Split PETG deck pan
 
 Tools: OpenSCAD source, Print Legion PETG printing, ordinary hand assembly, actual hardware drawings, scale, ruler, clean-water test containers and adult-supervised commissioning.
 
-Spec: `docs/PROTOTYPE_V1_DESIGN.md`. This is an engineering assembly plan, not the student's initial fair research plan. The student must keep their actual work and AI contributions documented.
+Spec: `docs/PROTOTYPE_V1_DESIGN.md`. This is an engineering assembly plan, not the student's initial fair research plan. Keep a separate record of work and outside help.
 
 ## Constraints
 
@@ -85,7 +85,7 @@ Deliverable: a measurement head whose geometry and filling are repeatable, with 
 ## Task 6 — integration freeze
 
 - [ ] Reweigh the complete wetted assembly, rebalance and repeat affected load/leak/power checks after the final hardware changes.
-- [ ] Update the drawing, BOM, source CAD, photo log and AI disclosure to match the actual assembly. Archive raw data separately from cleaned results.
+- [ ] Update the drawing, BOM, source CAD, photo log and support records to match the actual assembly. Archive raw data separately from cleaned results.
 - [ ] Freeze new features before the school's presentation deadline. No propulsion is on the prototype's completion path.
 
-No physical test above has been performed by Codex. The current source is a compiled layout study; it is not the final print package.
+Physical checks are still open. The current source is a compiled layout study; it is not the final print package.

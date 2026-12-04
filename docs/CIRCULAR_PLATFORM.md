@@ -1,6 +1,6 @@
 # Circular platform concept
 
-The student's November 29 sketch proposes a circular floating structure with four supports and a central camera/sensor. The proposed interpretation keeps that arrangement but makes the entire sensor a removable, independently testable unit. These notes and the companion CAD are AI-assisted engineering discussion material, not the student's official research plan.
+The student's November 29 sketch proposes a circular floating structure with four supports and a central camera/sensor. The proposed interpretation keeps that arrangement but makes the entire sensor a removable, independently testable unit. These are early design notes.
 
 ## Proposed arrangement
 

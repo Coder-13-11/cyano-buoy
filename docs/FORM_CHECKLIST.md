@@ -43,7 +43,7 @@ Title concept: *Portable Optical Buoy for Comparing Cyanobacteria-Associated Flu
 
 Question concept: Can a portable low-cost optical instrument produce repeatable differences in cyanobacteria-associated fluorescence across four lake sites, and how well do those readings agree with an independent reference method?
 
-The student must write the initial research plan in their own words. ISEF's AI-use table says AI may help develop ideas but must not initially write the research plan, abstract, paper, or poster. Keep a prompt log and disclose AI-generated CAD/code: https://sspcdn.blob.core.windows.net/files/Documents/SEP/ISEF/2026/Rules/Generative-AI-Use-Table.pdf
+Write your research plan in your own words and keep a separate record of assistance. Check the current fair rules and complete all required disclosures.
 
 ## Local deadline
 

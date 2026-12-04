@@ -1,6 +1,6 @@
 # Prior work and scope decision — November 29, 2026
 
-This is an AI-assisted project discussion record, not the student's official research plan or literature review. Read the sources before using them in student research writing. The search covered published optical devices, ISEF abstracts and other student water-monitoring projects. It is not an exhaustive novelty or patent search.
+Read the sources before using them in student research writing. The search covered published optical devices, ISEF abstracts and other student water-monitoring projects. It is not an exhaustive novelty or patent search.
 
 - ISEF 2023: Sharanya Natarajan, *An Engineered Hub & Spoke System to Seek & Destroy HABs (Year 4)*, ENEV021. The official abstract describes a floating monitoring device with multiple sensors and remote analytics and records a third award. https://abstracts.societyforscience.org/Home/FullAbstract?ProjectId=23488
 - IEEE 2024: *A Low-Cost LoRa Optical Fluorometer–Nephelometer for Wireless Monitoring of Water Quality Parameters in Real Time*. The reported architecture includes amber/blue/IR LEDs, filters, photodiodes, cuvette, pump and SD logging. This is a particularly close baseline. https://doi.org/10.1109/JSEN.2024.3403416

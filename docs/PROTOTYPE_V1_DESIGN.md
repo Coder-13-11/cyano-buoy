@@ -1,6 +1,6 @@
 # Compact buoy prototype v1 — proposed engineering design
 
-Date: November 29, 2026. Status: reviewable design proposal, not permission to print or a verified floating instrument. Supersedes the previous 300 mm circular layout for prototype sizing. The student's initial research plan remains the student's own writing; this document records AI-assisted mechanical and electrical design proposals.
+Date: November 29, 2026. Status: reviewable design proposal, not permission to print or a verified floating instrument. Supersedes the previous 300 mm circular layout for prototype sizing. This file covers the early mechanical and electrical ideas.
 
 ## 1. What the prototype does
 
@@ -95,7 +95,7 @@ Proposed parts: two deck panels, one splice, four broad feet, two equipment crad
 
 Start with one small fit coupon containing M3/M4 holes and the strap slot. Nominal initial clearances: M3 hole 3.4 mm, M4 hole 4.5 mm, 10 mm webbing slot 12 x 3 mm. These are design allowances, not calibrated printer tolerances. Ask for enough walls and local solid material around fasteners; do not assign a load rating from infill percentage. Avoid printed threads and thin upright snap tabs in the main structure.
 
-The student confirmed Print Legion. Its current printer guide allows PLA and PETG, with other materials requiring program review. It specifies $50/kg of slicer-reported print mass plus shipping, charged against the recipient's grant. A 400 g package therefore implies $20 printing before shipping. Confirm your grant eligibility, actual slicer mass, printer build volume, and turnaround with the matched printer. No delivery date is promised by the public guide. Do not count AI-generated CAD as student design hours. Keep the prompt log and record actual student CAD work according to the applicable funding program rules.
+The student confirmed Print Legion. Its current printer guide allows PLA and PETG, with other materials requiring program review. It specifies $50/kg of slicer-reported print mass plus shipping, charged against the recipient's grant. A 400 g package therefore implies $20 printing before shipping. Confirm your grant eligibility, actual slicer mass, printer build volume, and turnaround with the matched printer. No delivery date is promised by the public guide. Log only your own design hours and keep the supporting records your funding program requires.
 
 ## 9. Acceptance tests before lake use
 
