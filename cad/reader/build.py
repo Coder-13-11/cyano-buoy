@@ -203,9 +203,12 @@ def three():
         objects.append(f'<object id="{idx}" type="model" name="{name}"><mesh><vertices>'+''.join(vertices)+'</vertices><triangles>'+''.join(tris)+'</triangles></mesh></object>')
         items.append(f'<item objectid="{idx}" transform="1 0 0 0 1 0 0 0 1 {dx} {dy} 0"/>')
     with zipfile.ZipFile(out/'CyanoV1-Plate.3mf','w',8) as z:
-        z.writestr('[Content_Types].xml','<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="model" ContentType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml"/></Types>')
-        z.writestr('_rels/.rels','<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Target="/3D/3dmodel.model" Id="rel0" Type="http://schemas.microsoft.com/3dmanufacturing/2013/01/3dmodel"/></Relationships>')
-        z.writestr('3D/3dmodel.model','<model unit="millimeter" xml:lang="en-US" xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02"><resources>'+''.join(objects)+'</resources><build>'+''.join(items)+'</build></model>')
+        def save(name, content):
+            info = zipfile.ZipInfo(name, date_time=(2026,12,4,0,0,0))
+            z.writestr(info, content, compress_type=zipfile.ZIP_DEFLATED)
+        save('[Content_Types].xml','<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="model" ContentType="application/vnd.ms-package.3dmanufacturing-3dmodel+xml"/></Types>')
+        save('_rels/.rels','<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Target="/3D/3dmodel.model" Id="rel0" Type="http://schemas.microsoft.com/3dmanufacturing/2013/01/3dmodel"/></Relationships>')
+        save('3D/3dmodel.model','<model unit="millimeter" xml:lang="en-US" xmlns="http://schemas.microsoft.com/3dmanufacturing/core/2015/02"><resources>'+''.join(objects)+'</resources><build>'+''.join(items)+'</build></model>')
 three()
 
 # Export individual parts and a separate assembly with component envelopes.
@@ -214,10 +217,23 @@ for n in parts:
     step()
     (out/"CyanoV1.step").replace(out/(n+".step"))
 hardware={
-'Perfboard':[box(42,74,4.5,49.5,6.2,7.8)],
-'XIAO_RP2040':[box(53,74,5.6,23.4,8.5,10.1),box(68,74.7,9.8,19.2,10.1,13.6),box(57,63,11.5,17.5,10.1,11.4)],
-'ADS1115':[box(47,72.4,30,47.8,8.5,10.1),box(56,62,36,41,10.1,11.7),box(47,51,35,42,10.1,13.1),box(68.4,72.4,35,42,10.1,13.1)],
-'MCP6002':[box(42.8,49.8,13,23,8.5,12.2)],
+'Carrier':[box(42,74,4.5,49.5,6.2,7.8)],
+'XIAO_RP2040':[box(53,74,5.6,23.4,9.8,11.4),box(68,74.7,9.8,19.2,11.4,14.9),box(57,63,11.5,17.5,11.4,12.7)],
+'ADS1115':[box(45.7,71.1,31,48.8,9.8,11.4),box(55,61,37,42,11.4,13),box(45.7,49.7,36,43,11.4,14.4),box(67.1,71.1,36,43,11.4,14.4)],
+'XIAO_mount':[box(55,71,7.6,21,7.8,9.8)],
+'ADC_mount':[box(48,69,33,47,7.8,9.8)],
+'U1':[box(45.25,49.15,23.75,28.65,7.8,9.55)],
+'R1':[box(43.3,45.3,21.275,22.525,7.8,8.4)],
+'R2':[box(43.3,45.3,19.075,20.325,7.8,8.4)],
+'C1':[box(43.3,45.3,16.875,18.125,7.8,9.05)],
+'R3':[box(51.475,52.725,25.2,27.2,7.8,8.4)],
+'C2':[box(53.525,54.775,25.2,27.2,7.8,9.05)],
+'C3':[box(49.0,51.0,29.075,30.325,7.8,9.05)],
+'C4':[box(47.9,51.1,20.3,21.9,7.8,9.5)],
+'Q1':[box(48.525,49.875,12.025,14.975,7.8,8.95)],
+'R4':[box(48.375,49.625,16.95,18.95,7.8,8.4)],
+'R5':[box(43.5,45.5,14.575,15.825,7.8,8.4)],
+'R6':[box(48.5,50.5,9.375,10.625,7.8,8.4)],
 'LED_590nm':[box(17.5,22.5,9,17.6,17.5,22.5),box(17,23,8,9,17,23)],
 'BPW34':[box(34.4,37.6,24.3,29.7,17.85,22.15)],
 'RG630':[box(28.8,31.8,20.75,33.25,13.6,26.1)],

@@ -15,6 +15,16 @@ A yellow LED shines through one side of a square cuvette. A photodiode looks in 
 3. Copy [main.py](firmware/main.py) to a XIAO RP2040 running MicroPython. Open the USB serial console and reset the board.
 4. Put in a capped water blank, close the hood, type `blank_01` and press Enter. Save the header and 12 rows on the laptop. Use a fresh ID each time. See [first readings](docs/build.md#first-readings) for the checks.
 
+## Board and wiring
+
+The 32 × 45 mm carrier holds the amplifier and LED switch. The XIAO and ADS1115 sit on insulating pads and connect with short wires. Match the printed labels. The rows of holes have a different order from the pins on the modules.
+
+[KiCad project](hardware/cyano/cyano.kicad_pro) · [Schematic](hardware/cyano/cyano.kicad_sch) · [Gerbers and drill file](hardware/cyano/gerbers.zip) · [Checks before ordering](hardware/cyano/README.md)
+
+![Actual front and back copper with pad locations](docs/pcb.png)
+
+![Wire map for the controller, ADC, LED and photodiode](docs/wiring.png)
+
 ## Design files
 
 - [Full assembly including electronics](cad/reader/Reader-with-electronics.step) · [Onshape enclosure](https://cad.onshape.com/documents/fa26c5fcbf3aa036ca43b9e7/w/6e625fb1fb1a4170f8710907/e/12e081facb7c92317ee7116d)
