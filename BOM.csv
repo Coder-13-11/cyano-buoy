@@ -3,22 +3,22 @@ Bench,MCU,Seeed XIAO RP2040,1,https://wiki.seeedstudio.com/XIAO-RP2040/,Unconfir
 Bench,ADC,Adafruit ADS1115 #1085,1,https://www.adafruit.com/product/1085,Unconfirmed,25.4 x 17.8 mm STEMMA QT board. Use 3.3 V and solder wires.
 Bench,J1,Vishay BPW34,2,https://www.vishay.com/en/product/81521/,Unconfirmed,Fit one. One spare.
 Bench,J2,Kingbright WP7113SYCK,2,https://www.kingbrightusa.com/images/catalog/SPEC/WP7113SYCK.pdf,Unconfirmed,"5 mm clear, 590 nm. Fit one. One spare."
-Bench,U1,MCP6002-I/P,1,https://www.microchip.com/en-us/product/MCP6002,Unconfirmed,DIP-8
-Bench,Q1,2N3904,1,https://www.onsemi.com/download/data-sheet/pdf/2n3904-d.pdf,Unconfirmed,TO-92
-Bench,R1,10k 1% axial resistor,1,https://www.digikey.com/en/products/result?keywords=10k+1%25+axial+resistor,Unconfirmed,
-Bench,R2,2.2k 1% axial resistor,1,https://www.digikey.com/en/products/result?keywords=2.2k+1%25+axial+resistor,Unconfirmed,
-Bench,R3,330k 1% axial resistor,1,https://www.digikey.com/en/products/result?keywords=330k+1%25+axial+resistor,Unconfirmed,
-Bench,R4,4.7k 1% axial resistor,1,https://www.digikey.com/en/products/result?keywords=4.7k+1%25+axial+resistor,Unconfirmed,
-Bench,R5,100k 1% axial resistor,1,https://www.digikey.com/en/products/result?keywords=100k+1%25+axial+resistor,Unconfirmed,
-Bench,R6,220 ohm 1% axial resistor,1,https://www.digikey.com/en/products/result?keywords=220+ohm+1%25+axial+resistor,Unconfirmed,
-Bench,C1 C3,100 nF X7R 10V through hole capacitor,2,https://www.digikey.com/en/products/result?keywords=100+nF+X7R+10V+through+hole+capacitor,Unconfirmed,
-Bench,C2,22 pF C0G 10V through hole capacitor,1,https://www.digikey.com/en/products/result?keywords=22+pF+C0G+10V+through+hole+capacitor,Unconfirmed,
-Bench,C4,10 uF X7R 10V through hole capacitor,1,https://www.digikey.com/en/products/result?keywords=10+uF+X7R+10V+through+hole+capacitor,Unconfirmed,
-Bench,PCB,2.54 mm isolated pad perfboard,1,https://www.digikey.com/en/products/result?keywords=2.54+mm+isolated+pad+perfboard,Unconfirmed,Trim to 32 x 45 mm before mounting.
+Bench,U1,MCP6002-I/SN,1,https://www.microchip.com/en-us/product/MCP6002,Unconfirmed,SOIC-8
+Bench,Q1,MMBT3904LT1G,1,https://www.onsemi.com/download/data-sheet/pdf/mmbt3904lt1-d.pdf,Unconfirmed,SOT-23
+Bench,R1,10k 1% 0805 resistor,1,https://www.digikey.com/en/products/result?keywords=10k+1%25+0805+resistor,Unconfirmed,
+Bench,R2,2.2k 1% 0805 resistor,1,https://www.digikey.com/en/products/result?keywords=2.2k+1%25+0805+resistor,Unconfirmed,
+Bench,R3,330k 1% 0805 resistor,1,https://www.digikey.com/en/products/result?keywords=330k+1%25+0805+resistor,Unconfirmed,
+Bench,R4,4.7k 1% 0805 resistor,1,https://www.digikey.com/en/products/result?keywords=4.7k+1%25+0805+resistor,Unconfirmed,
+Bench,R5,100k 1% 0805 resistor,1,https://www.digikey.com/en/products/result?keywords=100k+1%25+0805+resistor,Unconfirmed,
+Bench,R6,220 ohm 1% 0805 resistor,1,https://www.digikey.com/en/products/result?keywords=220+ohm+1%25+0805+resistor,Unconfirmed,
+Bench,C1 C3,100 nF X7R 10V 0805 capacitor,2,https://www.digikey.com/en/products/result?keywords=100+nF+X7R+10V+0805+capacitor,Unconfirmed,
+Bench,C2,22 pF C0G 10V 0805 capacitor,1,https://www.digikey.com/en/products/result?keywords=22+pF+C0G+10V+0805+capacitor,Unconfirmed,
+Bench,C4,10 uF X7R 10V 1206 capacitor,1,https://www.digikey.com/en/products/result?keywords=10+uF+X7R+10V+1206+capacitor,Unconfirmed,
+Bench,PCB,Cyano A1 32 x 45 mm two-layer FR4,1,https://jlcpcb.com/,Unconfirmed,See hardware/cyano/gerbers.zip. 1.6 mm thick. Check the preview before ordering.
 Bench,Filter,SCHOTT RG630 12.5 mm diameter x 3 mm,1,https://www.edmundoptics.com/p/rg-630-125mm-dia-longpass-filter/11327/,Unconfirmed,"Check thickness, transmission and blocking before ordering."
 Bench,Cell,CIFC340 glass fluorescence cuvette,4,https://cuvetist.com/product/cifc340-10-mm-optical-glass-fluorescence-cuvette-4-windows-3-5-ml-flat-bottom/,Unconfirmed,Start with one. Check cap dimensions and match remaining cells before buying.
 Bench,Print,Opaque black PLA 1.75 mm,1,https://www.prusa3d.com/product/prusament-pla-jet-black-1kg/,Unconfirmed,One shared spool. Use slicer mass for cost.
-Bench,Mount,Insulating double sided foam tape,1,https://www.digikey.com/en/products/result?keywords=Insulating+double+sided+foam+tape,Unconfirmed,Check compressed height. 0.6 mm under carrier. Check USB alignment.
+Bench,Mount,Insulating double sided foam tape,1,https://www.digikey.com/en/products/result?keywords=Insulating+double+sided+foam+tape,Unconfirmed,Check compressed height. 0.6 mm under carrier. 2 mm under each module.
 Bench,Seal,Opaque black electrical tape,1,https://www.digikey.com/en/products/result?keywords=Opaque+black+electrical+tape,Unconfirmed,Covers light leaks and retains optics
 Bench,Leads,30 AWG insulated hookup wire,1,https://www.digikey.com/en/products/result?keywords=30+AWG+insulated+hookup+wire,Unconfirmed,One set for the modules and optics
 Bench,Insulation,Small heat shrink tubing,1,https://www.digikey.com/en/products/result?keywords=Small+heat+shrink+tubing,Unconfirmed,
