@@ -1,6 +1,22 @@
 # Building the bench reader
 
-First, compare the parts on hand with the [BOM](../BOM.csv). Ownership is unconfirmed. Some links point to a supplier search, so match the value and package before ordering. Borrow a cell first if possible.
+The [original A1 estimate](A1-estimate.csv) covers one bench reader and a fit gauge. The estimate is $109.91 for parts plus $63.09 for shipping, or $173.00 before tax. Prices are from December 4, 2026. Shipping is an allowance across suppliers. Replace it with actual quotes and mark parts already on hand before ordering.
+
+The five print rows use each STL's solid volume, an assumed PLA density of 1.24 g/cm³ and $7.99 per kg. Each row rounds to cents. A slicer will give a better estimate with the intended infill, supports and brim. Buying a whole spool instead brings the original cash budget to $180.00. The PCB price covers the minimum lot of five bare boards. Upload the [Gerbers](../hardware/cyano/gerbers.zip) to the [quote page](https://cart.jlcpcb.com/) to price this design.
+
+Check whether the cuvette includes a suitable cap. A separate cap is outside this estimate. The build assumes access to a printer, calipers, a soldering station, fine tweezers, solder, flux, wire strippers and a multimeter.
+
+## Lab access for validation
+
+Confirm access to a documented nonliving pigment reference, a suitable reference fluorometer, thermometer, volumetric pipette and filler, clean sample containers, gloves, labels, and eye protection with the lab. These items are outside the parts purchase for the first build.
+
+| Item | Listed purchase or access cost in USD |
+| --- | ---: |
+| [Cayman #45958 nonliving C-phycocyanin, 1 mg](https://www.caymanchem.com/product/45958) | $32.00 plus [published U.S. standard overnight shipping](https://www.caymanchem.com/faq/how-much-will-shipping-cost) of $46.00. Confirm the lot documentation and matching blank with the lab. |
+| [UF fluorescence spectrophotometer](https://geology.ufl.edu/research-and-facilities/facilities/hydrogeochemistry-laboratory/hydrogeochemistry-laboratory-analysis-prices/) | $35/hour external academic or $50/hour external market. Access and applicable rate are unconfirmed. |
+| [Digital lab thermometer](https://www.carolina.com/lab-thermometers/digital-pocket-thermometer/745360.pr) | $25.95 |
+| [1 mL Class A pipette](https://www.thelabstockroom.com/products/class-a-graduated-borosilicate-glass-volumetric-pipette) and [12 glass vials](https://www.carolina.com/lab-supplies-and-equipment/lab-glass-plasticware/lab-dishes/10261.ct?viewIndex=24&viewSize=12) | $16.89 + $26.30 = $43.19 |
+| [Nitrile gloves](https://www.homedepot.com/p/330438900), [dry labeling tape](https://www.target.com/p/-/A-13356386), and [splash goggles](https://www.carolina.com/lab-eye-protection/goggles-economy-chemical-splash/646706B.pr) | $2.98 + $2.99 + $5.35 = $11.32 |
 
 ## Fit check
 

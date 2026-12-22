@@ -1,0 +1,21 @@
+Part,Qty,Selection status,Specification or purpose,Release requirement
+Closed-cell PE foam ring,1,Proposed geometry,360 mm OD x 180 mm ID x 60 mm thick,Source buoyancy-grade stock and weigh it; no open-cell sponge
+Left and right deck panels,2,Layout CAD,Each nominally 160 x 160 mm with 4 mm skin and 6 mm ribs,Confirm printer and proof-test before full equipment load
+Splice plate,1,Layout CAD,40 x 140 x 6 mm with four M4 holes,Check joint fit and load test
+Load-spreading feet,4,Layout CAD,55 x 40 x 8 mm with M4 nut recess,Fit real nuts and confirm flush underside
+Fit coupon,1,Layout CAD,M3 M4 and webbing slot test,Print before hardware interfaces are frozen
+Equipment cradles and tether brackets,1 set,Not yet modeled,Match actual cases and reinforced frame anchors,Need real dimensions and tether proof test
+Dry electronics enclosure,1,Not selected,Body allowance 180 x 125 x 80 mm with gasket and rated cable entries,Exact SKU rating dimensions flanges and weight must be checked
+Wet-bay splash cover and protected subassemblies,1 set,Envelope only,110 x 100 x 110 mm reserve for pump and optical head,Protect motor and amplifier independently from leaks
+Protected USB power bank,1,Not selected,5 V output at least 2 A continuous; compact commercial protected unit,Measure capacity startup behavior and dimensions
+5 V peristaltic pump,1,Candidate,Adafruit 3910; 104 g; nominal 500 mA; up to 100 mL/min,Confirm real pump head dimensions and measured delivery
+Flow-through sample cell,1,Unresolved,Fixed optical path and sealed tube fittings,Choose commercial cell or validate separate cap and seals before pumping
+Silicone or compatible sample tubing,1 set,Provisional,Match pump tubing; candidate 3910 uses 5 mm OD and 3.5 mm ID,Check bend radius material compatibility air leaks and carryover
+Coarse intake guard and depth clamp,1 set,Not yet modeled,Adjustable 50 to 150 mm below waterline; coarse debris guard,Do not use fine filtering that removes target material
+M4 bolts washers and locknuts,12 sets,Provisional count,Four joint bolts and four foot bolts plus four equipment retention points,Select lengths from real stack; count changes with cradle design
+M3 hardware,1 small kit,Provisional,Sensor and internal mounting,Choose after optical head and PCB layout
+10 mm webbing and buckles,4 sets,Provisional,Retain foam without adhesive,Verify slot and routing with real cases
+Retrieval line and two-point bridle,1 set,Provisional,Low attachment to reinforced frame,No attachment to enclosure lid; proof-test mounting
+Cable glands and detachable sensor harness,1 set,Not selected,Match jacket diameters and preserve seal,No tubes routed through battery box
+Controller ADC SD and drivers,1 set,Use sensor BOM,Log raw optical readings and operate pump/LEDs,Check voltage limits flyback protection and motor noise
+Black optical enclosure and emission filter,1 set,Sensor design pending,Fixed sample geometry and filtered detector view,Select after bench sensitivity tests; no spray on optical surfaces

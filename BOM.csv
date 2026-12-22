@@ -1,30 +1,29 @@
-Stage,Ref,Item,Qty,Link,Owned,Notes
-Bench,MCU,Seeed XIAO RP2040,1,https://wiki.seeedstudio.com/XIAO-RP2040/,Unconfirmed,Use the original board with USB-C
-Bench,ADC,Adafruit ADS1115 #1085,1,https://www.adafruit.com/product/1085,Unconfirmed,25.4 x 17.8 mm STEMMA QT board. Use 3.3 V and solder wires.
-Bench,J1,Vishay BPW34,2,https://www.vishay.com/en/product/81521/,Unconfirmed,Fit one. One spare.
-Bench,J2,Kingbright WP7113SYCK,2,https://www.kingbrightusa.com/images/catalog/SPEC/WP7113SYCK.pdf,Unconfirmed,"5 mm clear, 590 nm. Fit one. One spare."
-Bench,U1,MCP6002-I/SN,1,https://www.microchip.com/en-us/product/MCP6002,Unconfirmed,SOIC-8
-Bench,Q1,MMBT3904LT1G,1,https://www.onsemi.com/download/data-sheet/pdf/mmbt3904lt1-d.pdf,Unconfirmed,SOT-23
-Bench,R1,10k 1% 0805 resistor,1,https://www.digikey.com/en/products/result?keywords=10k+1%25+0805+resistor,Unconfirmed,
-Bench,R2,2.2k 1% 0805 resistor,1,https://www.digikey.com/en/products/result?keywords=2.2k+1%25+0805+resistor,Unconfirmed,
-Bench,R3,330k 1% 0805 resistor,1,https://www.digikey.com/en/products/result?keywords=330k+1%25+0805+resistor,Unconfirmed,
-Bench,R4,4.7k 1% 0805 resistor,1,https://www.digikey.com/en/products/result?keywords=4.7k+1%25+0805+resistor,Unconfirmed,
-Bench,R5,100k 1% 0805 resistor,1,https://www.digikey.com/en/products/result?keywords=100k+1%25+0805+resistor,Unconfirmed,
-Bench,R6,220 ohm 1% 0805 resistor,1,https://www.digikey.com/en/products/result?keywords=220+ohm+1%25+0805+resistor,Unconfirmed,
-Bench,C1 C3,100 nF X7R 10V 0805 capacitor,2,https://www.digikey.com/en/products/result?keywords=100+nF+X7R+10V+0805+capacitor,Unconfirmed,
-Bench,C2,22 pF C0G 10V 0805 capacitor,1,https://www.digikey.com/en/products/result?keywords=22+pF+C0G+10V+0805+capacitor,Unconfirmed,
-Bench,C4,10 uF X7R 10V 1206 capacitor,1,https://www.digikey.com/en/products/result?keywords=10+uF+X7R+10V+1206+capacitor,Unconfirmed,
-Bench,PCB,Cyano A1 32 x 45 mm two-layer FR4,1,https://jlcpcb.com/,Unconfirmed,See hardware/cyano/gerbers.zip. 1.6 mm thick. Check the preview before ordering.
-Bench,Filter,SCHOTT RG630 12.5 mm diameter x 3 mm,1,https://www.edmundoptics.com/p/rg-630-125mm-dia-longpass-filter/11327/,Unconfirmed,"Check thickness, transmission and blocking before ordering."
-Bench,Cell,CIFC340 glass fluorescence cuvette,4,https://cuvetist.com/product/cifc340-10-mm-optical-glass-fluorescence-cuvette-4-windows-3-5-ml-flat-bottom/,Unconfirmed,Start with one. Check cap dimensions and match remaining cells before buying.
-Bench,Print,Opaque black PLA 1.75 mm,1,https://www.prusa3d.com/product/prusament-pla-jet-black-1kg/,Unconfirmed,One shared spool. Use slicer mass for cost.
-Bench,Mount,Insulating double sided foam tape,1,https://www.digikey.com/en/products/result?keywords=Insulating+double+sided+foam+tape,Unconfirmed,Check compressed height. 0.6 mm under carrier. 2 mm under each module.
-Bench,Seal,Opaque black electrical tape,1,https://www.digikey.com/en/products/result?keywords=Opaque+black+electrical+tape,Unconfirmed,Covers light leaks and retains optics
-Bench,Leads,30 AWG insulated hookup wire,1,https://www.digikey.com/en/products/result?keywords=30+AWG+insulated+hookup+wire,Unconfirmed,One set for the modules and optics
-Bench,Insulation,Small heat shrink tubing,1,https://www.digikey.com/en/products/result?keywords=Small+heat+shrink+tubing,Unconfirmed,
-Bench,USB,Slim USB C data cable,1,https://www.digikey.com/en/products/result?keywords=Slim+USB+C+data+cable,Unconfirmed,Use a computer to power and log data
-Validation,Reference,Nonliving C-phycocyanin standard,1,https://www.sigmaaldrich.com/US/en/search/phycocyanin?focus=products,Unconfirmed,"Arrange with mentor. Confirm documented concentration, matching blank and SDS. Price unknown."
-Validation,Comparison,Reference fluorometer access,1,https://pubs.usgs.gov/publication/tm1D10,Unconfirmed,Borrow from lab. Access and cost open.
-Validation,Temp,Lab thermometer,1,https://www.fishersci.com/us/en/catalog/search/products?keyword=thermometer,Unconfirmed,Borrow if possible
-Validation,Supplies,Volumetric pipettes and clean containers,1,https://www.fishersci.com/us/en/catalog/search/products?keyword=volumetric+pipettes,Unconfirmed,Lab set
-Validation,PPE,"Gloves, labels and eye protection",1,https://www.fishersci.com/us/en/browse/90136019/personal-protective-equipment,Unconfirmed,Use school-approved supplies
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+Seeed XIAO RP2040,Part,1,4.90,4.90,https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/102010428/14672129,DigiKey,Grant,USB-C microcontroller for ADC reads and serial logging.
+Adafruit ADS1115 #1085,Part,1,14.95,14.95,https://www.digikey.com/en/products/detail/adafruit-industries-llc/1085/5761229,DigiKey,Grant,"16-bit STEMMA QT breakout, 25.4 x 17.8 mm. Use 3.3 V and solder wires."
+Vishay BPW34 photodiode,Part,1,1.37,1.37,https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/BPW34/1681149,DigiKey,Grant,One detector for the optical head.
+Kingbright WP7113SYCK LED,Part,1,0.26,0.26,https://www.digikey.com/en/products/detail/kingbright/WP7113SYCK/20381501,DigiKey,Grant,One 5 mm clear 590 nm excitation LED.
+MCP6002-I/SN dual op amp,Part,1,0.42,0.42,https://www.digikey.com/en/products/detail/microchip-technology/MCP6002-I-SN/500876,DigiKey,Grant,SOIC-8 photodiode amplifier and reference buffer.
+MMBT3904LT1G NPN transistor,Part,1,0.14,0.14,https://www.digikey.com/en/products/detail/onsemi/MMBT3904LT1G/919601,DigiKey,Grant,SOT-23 LED switch. Select cut tape.
+10 kΩ 1% 0805 resistor,Part,1,0.10,0.10,https://www.digikey.com/en/products/detail/yageo/RC0805FR-0710KL/730482,DigiKey,Grant,Reference divider.
+2.2 kΩ 1% 0805 resistor,Part,1,0.10,0.10,https://www.digikey.com/en/products/detail/yageo/RC0805FR-072K2L/727676,DigiKey,Grant,Reference divider.
+330 kΩ 1% 0805 resistor,Part,1,0.10,0.10,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07330KL/727867,DigiKey,Grant,Photodiode amplifier feedback.
+4.7 kΩ 1% 0805 resistor,Part,1,0.10,0.10,https://www.digikey.com/en/products/detail/yageo/RC0805FR-074K7L/727929,DigiKey,Grant,LED switch base resistor.
+100 kΩ 1% 0805 resistor,Part,1,0.11,0.11,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07100KL/730491,DigiKey,Grant,LED switch pull-down.
+220 Ω 1% 0805 resistor,Part,1,0.10,0.10,https://www.digikey.com/en/products/detail/yageo/RC0805FR-07220RL/727741,DigiKey,Grant,LED current limiting.
+100 nF X7R 25 V 0805 capacitor,Part,2,0.10,0.20,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KACNNNC/3889185,DigiKey,Grant,Two 0805 capacitors for the power and reference circuits.
+22 pF C0G 50 V 0805 capacitor,Part,1,0.19,0.19,https://www.digikey.com/en/products/detail/kemet/C0805C220J5GACTU/411388,DigiKey,Grant,Photodiode amplifier feedback capacitor.
+10 µF X7R 25 V 1206 capacitor,Part,1,0.61,0.61,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL31B106KAHVPNE/5961673,DigiKey,Grant,Carrier supply bypass.
+Cyano A1 two-layer FR4 PCB fabrication lot,PCB,1,2.00,2.00,https://cart.jlcpcb.com/,JLCPCB,Grant,Advertised base fabrication rate for one lot of five. Design is 32 x 45 mm and 1.6 mm thick. Confirm the Gerber quote and shipping.
+SCHOTT RG630 filter #54-658,Part,1,37.00,37.00,https://www.edmundoptics.com/p/rg-630-125mm-dia-longpass-filter/11327/,Edmund Optics,Grant,12.5 mm diameter x 3 mm longpass filter for the detector.
+Cuvetist CIFC340-1 fluorescence cuvette,Part,1,20.00,20.00,https://cuvetist.com/product/cifc340-10-mm-optical-glass-fluorescence-cuvette-4-windows-3-5-ml-flat-bottom/?attribute_construction=Optical+Glass&attribute_grade=Acid%2FAlkali+Resistant&attribute_pack=1+pc,Cuvetist,Grant,One four-window 10 mm path cell for the fit and repeatability checks. Check cap clearance.
+"Inland black PLA 1.75 mm, 1 kg",3D printed,1,7.99,7.99,https://www.microcenter.com/product/692935/inland-175mm-pla-basic-3d-printer-filament-1kg-(22lbs,Micro Center,Grant,Advertised in-store price. Use available opaque black filament if the printer has it.
+"3M VHB GPH 060, 0.6 mm foam tape",Part,1,4.28,4.28,https://www.tme.com/us/en-us/details/3m-60-6-5/fixing-tapes/3m/3m-vhb-gph-060-6mmx5m/,TME,Grant,One roll for the carrier. Check compressed height.
+2 mm insulating foam mounting pads,Part,1,6.79,6.79,https://www.magconn.com/products/5x-3m-9448a-strong-double-sided-black-foam-tape-pad-mounting-adhesive-hot,Magconn,Grant,Select the 50 x 70 x 2 mm rectangle pack. Mounts the controller and ADC. Check compressed height and port alignment.
+3M Temflex 165 black electrical tape,Part,1,4.77,4.77,https://www.digikey.com/en/products/detail/3m/165BK4A/13573906,DigiKey,Grant,Covers light leaks and retains optics.
+"Adafruit #2002 blue 30 AWG wire, 2 m",Part,1,0.75,0.75,https://www.digikey.com/en/products/detail/adafruit-industries-llc/2002/6827149,DigiKey,Grant,Insulated leads for power and signal.
+"Adafruit #2003 black 30 AWG wire, 2 m",Part,1,0.75,0.75,https://www.digikey.com/en/products/detail/adafruit-industries-llc/2003/6827150,DigiKey,Grant,Insulated leads for ground and return.
+3M 1.5 mm black heat shrink,Part,1,4.42,4.42,https://www.digikey.com/en/products/detail/3m/SFTW-203-1-16-48-BLACK/3865983,DigiKey,Grant,One 4 ft length for insulating soldered leads.
+CviLux DH-20UE0063-NH USB-C data cable,Part,1,4.51,4.51,https://www.digikey.com/en/products/detail/cvilux-usa/DH-20UE0063-NH/13177518,DigiKey,Grant,One 1 m cable for computer power and serial data. Check plug fit.
+Shipping,Shipping,1,68.00,68.00,,,Grant,
+Total,,,,184.91,,,,

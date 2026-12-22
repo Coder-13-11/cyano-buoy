@@ -1,0 +1,11 @@
+Item,Allowance_g,Basis
+Closed-cell foam ring,160,Calculated at 35 kg per cubic metre; weigh actual stock
+All printed parts,550,Planning ceiling including deck feet mounts and covers; replace with slicer mass
+Purchased dry enclosure,300,Unselected size and weight; actual box may exceed this
+Protected commercial power bank,200,Unselected; verify physical dimensions and mass
+Pump,104,Adafruit 3910 published weight; candidate only
+Optics cell filter and detector,160,Unselected components; includes sample retained in cell
+Logger ADC drivers and wiring,100,Planning allowance
+Tubing glands and fittings,120,Planning allowance; includes retained liquid
+Fasteners straps and tether attachments,160,Planning allowance
+Total target allowance,1854,Sum of above; target <=1900 g and maximum 2000 g for proposed float

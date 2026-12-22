@@ -1,0 +1,18 @@
+subsystem,item,quantity,status,measurement_or_decision
+Optics,Square optical cuvette,2,provisional,Measure actual outside width and height before printing
+Optics,Amber LED near 590 nm,1,provisional,Verify wavelength and output against chosen filter
+Optics,Red/orange long-pass optical filter,1,provisional,Choose cutoff and diameter after bench test
+Optics,Camera module,1,comparison only,Measure PCB lens field of view and low-light capability
+Optics,Photodiode plus amplifier,1,comparison only,Measure PCB and noise floor
+Optics,Black opaque filament for cassette,1,provisional,Print and test for light leaks
+Water,Small low-voltage pump,1,provisional,Choose after tubing and sample-volume test
+Water,Food/lab compatible tubing,2 m,provisional,Measure outside diameter and check material suitability
+Water,Intake screen,1,provisional,Must not clog rapidly
+Electronics,Microcontroller with local storage,1,provisional,Select after detector decision
+Electronics,MicroSD card and holder,1,provisional,Log raw data plus site/time metadata
+Electronics,Rechargeable battery and protected supply,1,provisional,Determine runtime and waterproof housing
+Housing,Sealed electronics enclosure,1,provisional,Measure exact model and cable glands
+Housing,Cable glands and seals,as needed,provisional,Match tubing and wire diameters
+Buoy,Two closed-cell floats,2,provisional,Measure diameter length and buoyancy
+Buoy,Deck fasteners and tether,as needed,provisional,Corrosion resistant; verify retention and stability
+Validation,Commercial/reference cyanobacteria or chlorophyll measurement,as available,unresolved,Arrange independent comparison with mentor/lab
