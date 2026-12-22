@@ -1,4 +1,4 @@
-// Compact ring prototype: review/fit geometry, NOT released for manufacture.
+// I'm using this ring to check spacing. The mounts still need work before printing.
 // Purchased foam and case envelopes are references, not printable float shells.
 // Units: mm. Set part to assembly, left_panel, right_panel, splice, foot, coupon.
 part = "assembly";

@@ -1,4 +1,4 @@
-// First-pass modular optical cassette. Units: mm.
+// My first holder lets me swap the camera and photodiode plates. Units in mm.
 // Select: "cradle", "sleeve", "camera_plate", "photodiode_plate", "filter_ring"
 part = "cradle";
 $fn = 48;
