@@ -1,91 +1,56 @@
-# Compact buoy prototype implementation plan
+# How I'd build the float
 
-Goal: assemble and validate a compact tethered platform carrying an independently removable optical instrument.
+I'm keeping this plan around for after the bench tests. I want a tethered float that I can pull back in and a sensor I can take off without rewiring everything. The foam holds it up. The PETG panels, feet and bolted splice hold the two boxes in place.
 
-Architecture: a closed-cell foam ring provides displacement. Split PETG deck panels, broad feet and a bolted splice support separate dry electronics and wet sampling modules. Optical validation remains useful before flotation or pumping is completed.
+My [drawing and numbers](PROTOTYPE_V1_DESIGN.md) assume a 360 mm ring with a 180 mm hole and 60 mm of foam. I'm aiming for 1.9 kg or less, with 2 kg as my proposed limit. I'll need real measurements, hand tools, a scale, a ruler and a supervised clean-water setup. I'll keep my fair plan and records of outside help separately.
 
-Tools: OpenSCAD source, Print Legion PETG printing, ordinary hand assembly, actual hardware drawings, scale, ruler, clean-water test containers and adult-supervised commissioning.
+## 1. Try cardboard before plastic
 
-Spec: `docs/PROTOTYPE_V1_DESIGN.md`. This is an engineering assembly plan, not the student's initial fair research plan. Keep a separate record of work and outside help.
+- [ ] Pick a gasketed case and protected 5 V USB power bank. Record model numbers, usable inside space, outside dimensions, ratings and actual weight in my [parts list](../hardware/prototype_v1_bom.csv) and [mass budget](../hardware/prototype_v1_mass_budget.csv).
+- [ ] Cut paper outlines for the detector, filter, cell and pump. Add spacers for height. The boards alone won't tell me if the lid shuts.
+- [ ] Try both boxes, fittings, glands, tube bends, straps and cables on 320 × 160 mm of cardboard. Take top and side photos with a ruler and try opening both lids.
+- [ ] Decide how to seal the flow cell before drawing fittings. Until then I'll load cuvettes by hand.
+- [ ] Add up the wet weight. Over 2 kg means I need a bigger ring or lighter parts.
 
-## Constraints
+## 2. Try one small print
 
-- Proposed outside diameter 360 mm, foam opening 180 mm, thickness 60 mm.
-- Target total mass <=1.9 kg; proposed maximum 2.0 kg for this ring, subject to actual freeboard and stability tests.
-- Two nominal 160 x 160 mm deck panels. Confirm printer build area including brim before release.
-- No reliance on a spray coating for enclosure seams or on hollow printed shells for flotation.
-- Actual enclosure, battery, optical head and fittings control final mounting CAD.
+- [ ] Ask the Print Legion printer about PETG, bed size, dispatch and cost. My old estimate used $50/kg plus shipping. I need space for the brim around both 160 × 160 mm panels.
+- [ ] Try `part="coupon"` in [OpenSCAD](../cad/prototype_v1_layout.scad) first. Measure how M3 and M4 bolts and the 10 mm strap fit before changing the holes.
+- [ ] Start the slicer discussion with at least four walls and six top and bottom layers. Check orientation, bridges and solid areas around bolts with the printer.
+- [ ] Finish the cradles, intake clamps and reinforced tether mounts from the mockup. Leave a flat spot for the splice.
+- [ ] Export each part separately. Save the plastic weight, support material and time. The full assembly includes foam and empty space drawn as solid blocks, so printing it would be a pretty expensive mistake.
 
-## Review focus
+If the prints arrive late I'll keep working on the bench tests.
 
-- Frame joint under real distributed equipment load: Task 3 proof test.
-- External glands/straps/covers colliding despite body-envelope fit: Task 1 mockup.
-- A completely sealed box becoming leaky after drilling: Task 4 indicators and gland tests.
-- Cell draining or admitting air after pump stop: Task 5 retention check.
-- Missing shipping or unsuitable material blocking the deadline: Task 2 printer confirmation before order.
+## 3. Find out how much the deck bends
 
-## Task 1 — freeze actual component envelopes
+- [ ] Weigh and measure the closed-cell ring. If I can't buy it precut, I'll have an experienced adult or shop cut the 360/180 mm ring from 60 mm stock.
+- [ ] Bolt the splice and four feet down with washers and locknuts. Strap the foam in without crushing it.
+- [ ] On land, support the deck on its four feet. Gradually bring the distributed dummy load to 2.5 kg for 30 minutes. My first targets are under 3 mm of sag, under 1 mm remaining after unloading and no cracks, loose fasteners or gaps in the joint.
+- [ ] With the power off and dummy loads secured, test the intended total mass in a controlled tank for 60 minutes. Measure the exposed foam at four points. I'm looking for at least 30 mm at each point and no more than 5 mm difference after balancing.
+- [ ] Stop if it keeps leaning or something comes loose. Recheck weight, shape and compression. Record how it recovers from a small tilt and how the retrieval attachment handles the pull test in the design notes.
 
-Files: update `hardware/prototype_v1_bom.csv`, `hardware/prototype_v1_mass_budget.csv` and `docs/PROTOTYPE_V1_DESIGN.md`.
+## 4. Keep the electronics dry
 
-- [ ] Choose a compact purchased gasketed enclosure and protected 5 V USB power bank. Record exact models, all external dimensions, internal usable dimensions, ratings and measured mass.
-- [ ] Select the detector, filter, cell and actual pump. Print paper outlines and stack-height spacers for the complete parts, not only their PCBs.
-- [ ] On a 320 x 160 mm cardboard deck, fit the two modules, glands, connectors, tube bends, straps and lid access. Save top/side photos and ruler measurements.
-- [ ] Resolve the sealed flow-cell solution before drawing pipe fittings. If not ready, keep manual cuvette loading as the bench mode.
-- [ ] Replace mass allowances. If the total exceeds 2.0 kg, enlarge the ring or reduce mass; do not proceed by calling the old calculation a payload rating.
+- [ ] Put the battery, controller, ADC, logger and protected drivers on a removable plate. Separate motor wiring from the detector leads.
+- [ ] Match the glands to the cable jackets, add strain relief and drip loops and keep tubing outside the dry case.
+- [ ] Splash-test the closed case with absorbent indicators inside and all electronics removed. Check every seam and gland. If water gets through I'll fix the seal and repeat the test.
+- [ ] Once it's dry and passes, check supply voltage, peak startup current and SD writes together.
+- [ ] Log power, faults and idle shutoff during a two-hour run. Use measured usable energy and load to update the runtime estimate.
 
-Deliverable: exact envelopes, mass list, accessible lids and no interference in the mockup.
+## 5. Check what happens when the pump stops
 
-## Task 2 — confirm printing and release a fit coupon
+- [ ] Try the matched LED, filter and detector with manual loading before mounting a sealed cell.
+- [ ] Run clean water from the intake through the cell and pump into a catch container. Measure the volume in the tubing and cell and compare the actual flow with the pump specs.
+- [ ] Cycle for 30 minutes. Inspect seals, tubing, motor and amplifier protection and drainage. Keep liquid away from exposed circuitry.
+- [ ] Set the real inlet and outlet heights. After each stop the optical window should stay completely flooded for at least 60 seconds. Look for bubbles, siphoning and drain-down.
+- [ ] Use blank and carryover checks to set flushing and settling times. Keep the raw files, preparation IDs and session IDs.
+- [ ] Wait for sensor validation, local approvals and supervision before fitting the depth clamp and separated return for a field pilot. Never discharge pigment standards into a lake.
 
-Files: `cad/prototype_v1_layout.scad`, later final hardware-specific models, and the student's build log.
+## 6. Put it back together and check again
 
-- [ ] Arrange a Print Legion printer and confirm PETG availability, actual build volume, slicer settings, cost and expected dispatch. Public guidance specifies $50/kg plus shipping; funding coverage and arrival are not guaranteed.
-- [ ] Ask for `part="coupon"` first if a local/quick test print is available. Check M3 and M4 bolts and the 10 mm strap slot. Record fit; compensate hole sizes from evidence.
-- [ ] Reserve 4 or more perimeters around main parts and 6 top/bottom layers as a proposed starting slicer request; have the printer review orientation, local solid regions and bridging. Slicer settings are not proof of structural capacity.
-- [ ] Finish the enclosure cradles, intake clamps and reinforced tether mounts using Task 1 dimensions. Preserve the deck splice's flat mating land. These mounts are not supplied by the simple box-envelope geometry.
-- [ ] Export the final individual parts, slice all of them and record mass/support material/print time. Do not print the whole assembly or foam envelope.
+- [ ] Weigh and balance the complete wet setup. Repeat any load, leak and power checks affected by changes.
+- [ ] Update my drawings, CAD, BOM, photos and records of help. Keep the original data separate from cleaned copies.
+- [ ] Leave time before the fair to explain what worked and what didn't. I'm leaving propulsion out of this version.
 
-Deliverable: printer-confirmed part package and a documented fit check. If print delivery misses the school schedule, keep the independently validated bench sensor as the fair deliverable; no rushed replacement float is required for the optical study.
-
-## Task 3 — frame and float assembly
-
-Files: record measurements/photos in the student's actual logbook; revise design if required.
-
-- [ ] Source closed-cell buoyancy foam. Have a capable adult or fabrication provider cut the 360/180 mm annulus from 60 mm stock if a premade ring is unavailable. Capture actual geometry and mass.
-- [ ] Bolt the deck splice and four support feet with washers/locknuts. Fit straps around the foam as the design drawing proposes, without crushing it.
-- [ ] Place distributed dummy masses on the four-foot-supported deck on land. Increase to 2.5 kg total for 30 minutes. Require <3 mm loaded deflection, <1 mm residual set after unloading, and no cracking, loose fasteners or joint opening as preliminary screens.
-- [ ] With no energized electronics, float the fully retained dummy load in a controlled tank. Test up to the intended total assembly mass, never assume it from individual component labels.
-- [ ] After 60 minutes, require at least 30 mm measured foam freeboard at all four points, <=5 mm unevenness after balancing, no progressive list and no detached foam/parts. If actual behavior disagrees, reweigh and inspect geometry/compression.
-- [ ] Test modest heel/recovery and the retrieval mounting as specified. Record conditions rather than claiming a general wave or towing rating.
-
-Deliverable: mechanically retained platform with measured load/freeboard and recovery evidence.
-
-## Task 4 — protected power and logger
-
-- [ ] Assemble the battery, MCU, ADC/logging and protected LED/pump drivers on a removable internal plate. Keep motor and sensitive analog wiring apart.
-- [ ] Fit glands to jacketed cables with the correct compression range. Keep all sample tubing outside the dry box; provide strain relief and drip loops.
-- [ ] With electronics removed, close the box with absorbent indicators inside and test representative splashes. Inspect seams and cable entries. A spray coating cannot clear a failed leak test.
-- [ ] Install electronics only after the case is dry and passes. Confirm driver supply voltage, startup peak and SD writes without resets.
-- [ ] Run a two-hour duty-cycle test. Record energy use, faults and idle auto-shutoff behavior. Revise runtime estimate from measured usable energy and load.
-
-Deliverable: dry, retrievable raw-data logging with demonstrated power margin.
-
-## Task 5 — sampling module
-
-- [ ] Secure the matched LED/filter/detector head and sealed cell in its optical enclosure. Manual cell loading on the bench precedes pumping.
-- [ ] Route intake -> cell -> pump -> catch container, then compare clean-water flow with delivered pump data. Measure actual flow and wet volume.
-- [ ] Cycle for 30 minutes and check tubing, seals, protected motor/amp and drainage. No liquid may reach unprotected circuitry.
-- [ ] With intake/outlet at the planned heights, stop the pump and verify the optical volume stays flooded for at least 60 seconds over repeated cycles. Investigate siphoning, drain-down and bubbles before using stop-flow readings.
-- [ ] Establish settling and flushing requirements from blank/carryover and signal tests. Preserve raw measurements and preparation/session IDs.
-- [ ] Only after sensor validation and the required local approvals, attach the inlet depth clamp and separated return outlet for supervised field pilot testing. Never discharge pigment standards into the lake.
-
-Deliverable: a measurement head whose geometry and filling are repeatable, with honest limits on the signals it can interpret.
-
-## Task 6 — integration freeze
-
-- [ ] Reweigh the complete wetted assembly, rebalance and repeat affected load/leak/power checks after the final hardware changes.
-- [ ] Update the drawing, BOM, source CAD, photo log and support records to match the actual assembly. Archive raw data separately from cleaned results.
-- [ ] Freeze new features before the school's presentation deadline. No propulsion is on the prototype's completion path.
-
-Physical checks are still open. The current source is a compiled layout study; it is not the final print package.
+These boxes are still open. So far I have a compiled layout and a plan for testing it.
