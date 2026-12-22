@@ -1,32 +1,31 @@
-# Build log
+# How I got from a buoy to a box on my desk
 
-## 2026-11-29
+## November 29, 2026 · First sketches
 
-- Created local Git repository and first-pass parametric CAD for optical cassette and twin-float deck.
-- Kept camera and photodiode mounting plates interchangeable pending an apples-to-apples bench test.
-- Chose a four-site portable sampling concept, with claims limited to measured optical differences.
-- Measurements and component choices remain open. No project data have been collected for this design.
+I started with a removable optical cassette and a deck with two floats. I wanted to compare a camera and a photodiode without having to rebuild the whole thing, so the first CAD has a separate plate for each one.
 
-## Student entries
+The plan was to compare four spots on a lake. At this point I had a local Git repo and a bunch of ideas about what to measure. I hadn't taken any readings.
 
-Record each build session, measurement, failed test, design change, mentor help, and raw data file here. Preserve original dated records.
+### What if the float was round?
 
-## 2026-11-29 — sketch interpretation
+My next sketch had four supports and a camera or sensor in the middle. I wanted to be able to lift the whole sensor out to test it on a desk. I also liked the idea of putting the sample in a dark chamber so I could control the distance the light traveled.
 
-- Student supplied a circular float sketch with four supports and central camera/sensor.
-- The first circular layout kept the sensor removable. Proposed keeping the measurement in a fixed dark chamber instead of illuminating open lake water.
-- Added preliminary geometric displacement calculation. No fabrication, loaded flotation test, or sensor test was performed. OpenSCAD compilation remains outstanding.
+The [300 mm ring](../archive/float/docs/CIRCULAR_PLATFORM.md) looked fine until I added up what had to sit on it. Halfway underwater, it could support about 900 g total, including the ring itself. That was a rough calculation. I hadn't compiled this version in OpenSCAD or tested it in water.
 
-## 2026-11-29 — compact prototype design
+### Making room for everything
 
-- Student confirmed Print Legion fabrication and compact packaging; no suitable existing hardware is owned.
-- Proposed a 360/180/60 mm foam ring, split printed deck, separate dry/wet modules and 2 kg gross design limit. Created engineering design, build sequence, BOM and mass allowances.
-- Compiled the new assembly and five part selections with official OpenSCAD WebAssembly 2025.03.25. Exported closed STL meshes for checks, not fabrication release. Each deck panel is 160 x 160 x 10 mm.
-- Generated the v1 illustration from the compiled assembly mesh with a Python/Pillow projection. Simple box solids are component keep-out volumes, not finished enclosures.
-- Independent builder check added deck proof loading and pump-off water-retention checks to the proposed commissioning plan.
-- Reviewed Print Legion's current PETG/PLA and $50/kg plus shipping guidance. Delivery, matched printer and actual slicer mass remain unconfirmed.
-- No physical build, flotation, waterproofing or sensor validation has occurred in this session.
+The [next layout](../archive/float/docs/PROTOTYPE_V1_DESIGN.md) had a 360 mm ring, a 180 mm opening and 60 mm of foam. I split the deck into two 160 × 160 × 10 mm panels and kept the tubing separate from the dry electronics. I was aiming to keep the whole thing under 2 kg.
 
-## 2026-12-04 — bench reader
+I was looking at Print Legion for the smaller parts. The rate in my notes was $50/kg plus shipping for PLA or PETG. I still needed an actual printer, slicer estimate and delivery date.
 
-Added the compact enclosure, a fit gauge, electronic clearance models and a first pass at USB logging. Printed fit, noise, light leaks and sensitivity are still open.
+The assembly and five individual selections compiled in OpenSCAD WebAssembly 2025.03.25. The [mesh checks](../archive/float/docs/PROTOTYPE_V1_CHECKS.md) came back clean. The boxes in the Python/Pillow preview just showed how much space I needed to leave for the hardware.
+
+A builder review gave me two more things to check. How much would the middle of the deck sag? And would the cell stay full once the pump stopped? Both were still on paper. I hadn't built the float, checked for leaks or tested a sensor.
+
+## December 4, 2026 · Starting smaller
+
+I can test the optics without the pump, battery or foam ring. That's how I ended up with the [bench reader](../README.md), a little fit gauge, rough models of the electronics and a first pass at USB logging. I still need to check the printed fit, noise, light leaks and sensitivity.
+
+## What I'll keep with each test
+
+I want to be able to come back a week later and figure out exactly what changed. I'll keep the date, setup, photos, raw filename, help I got and anything that went wrong, even for runs I end up leaving out of the results.

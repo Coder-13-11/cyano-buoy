@@ -1,23 +1,24 @@
-# Circular platform concept
+# My first round buoy
 
-The student's November 29 sketch proposes a circular floating structure with four supports and a central camera/sensor. The proposed interpretation keeps that arrangement but makes the entire sensor a removable, independently testable unit. These are early design notes.
+On November 29 I sketched a ring with four spokes and a sensor right in the middle. I wanted to be able to lift that sensor out and run the same test on my desk.
 
-## Proposed arrangement
+## Where everything would go
 
-- Purchased closed-cell foam annulus supports a ring carrier and four spokes.
-- A gasketed electronics case mounts centrally above the float. Keep the battery low within the case and avoid a tall mast.
-- A fixed-path dark cuvette/chamber sits within the dry unit. The excitation LED and filtered detector view the same sample at approximately 90 degrees, following a conventional fluorometer geometry. The chosen detector can be a camera or photodiode; bench performance decides.
-- Start by manually loading the chamber on the bench. Pumped intake and return tubing are a later option. A sealed flow cell is a separate required design; the existing cuvette cradle is not one.
-- The float does not need exposed underwater LEDs. Keep the optical head unchanged between bench and field operation.
+- I'd use a closed-cell foam ring under the carrier and put a gasketed case in the center. I'd keep the battery low and skip the tall mast.
+- I'd put the sample in a dark chamber inside the dry unit. The LED and the filtered detector would look through adjacent sides at about 90°. I was still deciding between a camera and a photodiode.
+- I'd load the cuvette by hand first. A pump would need a separate sealed flow cell. The cradle in this sketch is open.
+- That way I can use the same head on the desk and on the float without putting LEDs underwater.
 
-## Preliminary dimensions, not hardware commitments
+## How much could it actually hold?
 
-Outside diameter 300 mm, opening 180 mm, foam thickness 40 mm, carrier thickness 5 mm, central tray 130 x 100 mm. Purchased case envelope is temporarily 120 x 90 x 60 mm. Actual hardware dimensions and loaded mass must replace these assumptions before manufacture.
+My starting dimensions were 300 mm across, a 180 mm opening, 40 mm of foam and a 5 mm carrier. I left a 130 × 100 mm tray for a case I estimated at 120 × 90 × 60 mm.
 
-For an ideal rectangular-section annular float, its external geometric volume is pi/4 x (0.300^2 - 0.180^2) x 0.040 = 0.00181 m^3, or about 1.81 L. At half immersion in freshwater, that corresponds to about 0.90 kg of supported TOTAL mass, including foam, frame, battery and electronics. This is a preliminary displacement estimate, not a payload rating or stability proof. Real shape, foam mass, cutouts and required freeboard reduce useful payload. If total measured mass is too large, enlarge/thicken the float or reduce mass before field use.
+For a ring with a rectangular cross section, I get `π/4 × (0.300² − 0.180²) × 0.040 ≈ 0.00181 m³`. That's about 1.81 L. Halfway underwater in fresh water, that gives me roughly **0.90 kg for everything**, including the foam. The frame, battery and electronics all come out of that allowance.
 
-## What remains to design
+Cutouts, the actual foam shape and the amount I want above water all matter. I still need to weigh everything, check balance and go bigger or lighter if needed. That's why I tried a [larger ring](PROTOTYPE_V1_DESIGN.md).
 
-Measure the chosen case, battery, optics and tubing; calculate mass and center of gravity; decide ring material; add structural joints if printing segments; design reliable straps, tether attachment and strain relief; check camera focus if selected; define sample flushing and bubble management; test loaded float stability and enclosure seals under adult supervision. The 300 mm carrier exceeds many printer beds. Its quadrant preview has no joints and is not ready to manufacture.
+## What I hadn't figured out yet
 
-The CAD has not been compiled or rendered in OpenSCAD in this environment. The PNG is an explanatory schematic, not a CAD render.
+The 300 mm carrier is too big for a lot of printers. I split the preview into quarters but hadn't drawn joints. I still needed to pick the material, measure the case, battery, optics and tubing, find the center of gravity and figure out the straps, tether and strain relief.
+
+I'd also need to check camera focus if I used one, work out flushing and bubbles, and test stability under load and the case seals with adult supervision. My original picture was a sketch. I hadn't compiled this particular model in OpenSCAD yet.

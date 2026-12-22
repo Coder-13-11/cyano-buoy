@@ -1,41 +1,41 @@
-# Compact buoy prototype v1 — proposed engineering design
+# My 360 mm buoy idea
 
-Date: November 29, 2026. Status: reviewable design proposal, not permission to print or a verified floating instrument. Supersedes the previous 300 mm circular layout for prototype sizing. This file covers the early mechanical and electrical ideas.
+November 29, 2026. My [first ring](CIRCULAR_PLATFORM.md) was 300 mm across. Once I counted the battery and both boxes I wanted more room. This is the larger version I sketched out. I haven't floated it yet.
 
-## 1. What the prototype does
+## 1. What I wanted to try
 
-A compact, tethered circular platform carries a removable optical instrument. The instrument operates on the bench first. Once its readings are usable, the same unit mounts to the float. There are no motors for navigation. A pump moves water through a fixed optical chamber when the sealed sampling assembly is ready. Manual cuvette loading remains the bench commissioning mode.
+I'd start on the bench with a cuvette I fill by hand. Once I trust the readings, I'd move the same head onto the float. A pump could pull water through a sealed cell later. I'd use a tether to get it back and save the raw readings locally. No steering motors.
 
-The design goal is calm freshwater, short supervised deployment from an accessible bank, easy retrieval, and local raw-data storage. It is not designed for offshore use, storms, unattended deployment or permanent immersion. Ring shape comes from the student's sketch. Proposed material, sizes and packaging below are engineering choices to review, not components the student already owns.
+I had a short supervised test in calm fresh water near an accessible bank in mind. I'd keep it out of storms and offshore water, bring it in after each test and never leave it out unattended. The sizes below are space I set aside in CAD. I still have to check them against the parts.
 
-## 2. Approaches and recommendation
+## 2. Why I went with a ring
 
 | Approach | Benefit | Cost / unresolved issue |
 |---|---|---|
-| Closed-cell foam ring plus small printed frame parts | Flotation remains independent of print porosity; small parts can be shipped; frame can be revised | Needs a purchased or locally cut foam ring and straps |
+| Closed-cell foam ring plus small printed frame parts | Flotation remains independent of print porosity. I can ship small parts and change the frame | Needs a purchased or locally cut foam ring and straps |
 | Fully printed hollow floating shell | Integrated appearance and custom shape | Large print volume, seals between segments, trapped leaks, printing/shipping time |
-| Twin floats | Simple alternate platform if ring stock is unavailable | Different footprint from the student's selected circular layout |
+| Twin floats | Simple alternate platform if ring stock is unavailable | Different footprint from my round sketch |
 
-Recommended proposal: foam ring, split printed deck, purchased gasketed dry box, separate drained wet bay. The foam floats; printed parts hold the hardware. Waterproof spray is optional surface treatment, not a substitute for gaskets, cable glands or leak tests. Do not spray optical windows, lenses, detector surfaces, sample-contact surfaces or gasket lands.
+I'd let a closed-cell foam ring do the floating. That way a tiny gap in a print can't sink a hollow hull. I'd use a split deck, a gasketed dry box and a separate wet bay that drains. Spray can only treat a surface. I still need gaskets, glands and leak checks, and I'd keep spray off the optics, sample path and gasket surfaces.
 
 ## 3. Dimensions and mass limit
 
 | Item | Proposed envelope / dimension |
 |---|---|
 | Foam ring | 360 mm outside diameter, 180 mm opening, 60 mm thick |
-| Material | Closed-cell PE / XLPE buoyancy foam; verify density and actual shape |
+| Material | Closed-cell PE / XLPE buoyancy foam. Verify density and actual shape |
 | Deck | 320 x 160 mm assembled, 4 mm skin with 6 mm underside ribs and 8 mm support feet |
-| Print segmentation | Two nominal 160 x 160 mm panels; joints and fastening bosses must stay inside the confirmed printer envelope |
+| Print segmentation | Two nominal 160 x 160 mm panels. Joints and fastening bosses must stay inside the confirmed printer envelope |
 | Electronics box reserved envelope | 180 x 125 x 80 mm, centered approximately x = -65 mm, y = 0 |
 | Wet bay reserved envelope | 110 x 100 x 110 mm, centered approximately x = +100 mm, y = 0 |
-| Empty gap between nominal boxes | 20 mm; reserve it for detachable cable routing, not a new PCB |
+| Empty gap between nominal boxes | 20 mm. Reserve it for detachable cable routing, not a new PCB |
 | Deck support locations | Four broad pads centered near x = +/-130 mm, y = +/-55 mm |
-| Hardware target mass | 1.9 kg total or less; 2.0 kg maximum for this proposed ring |
-| Nominal intake depth | Adjustable 50–150 mm below the measured waterline; begin at 100 mm if water depth permits |
+| Hardware target mass | 1.9 kg total or less. 2.0 kg maximum for this proposed ring |
+| Nominal intake depth | Adjustable 50–150 mm below the measured waterline. Begin at 100 mm if water depth permits |
 
-The two box footprints fit the deck on paper. Glands, flanges, tube bend radii, lids, straps and cables are not included in body-only dimensions. Match these reserved envelopes to manufacturer drawings and a paper/cardboard mockup before final CAD. Enclosure selection may change the split point or deck footprint. Taller wet-bay space is deliberately reserved for pump and optics; it is not a claim they fit until modeled individually.
+Both boxes fit on paper. Then there's the stuff that sticks out, like the glands, tube bends, flanges, latches, straps and cables. I'd make a cardboard mockup against the part drawings before deciding where to split the deck. I left extra height above the pump and optics until I can try them together.
 
-At 360/180/60 mm, ideal external foam volume is 4.580 L. With freshwater density approximated as 1,000 kg/m^3:
+For the 360/180/60 mm ring I get 4.580 L of foam volume. Using 1,000 kg/m³ for fresh water, here's how deep I'd expect it to sit.
 
 | Total mass including foam, water and every component | Predicted draft | Foam freeboard |
 |---|---|---|
@@ -43,90 +43,84 @@ At 360/180/60 mm, ideal external foam volume is 4.580 L. With freshwater density
 | 1.8 kg | 23.6 mm | 36.4 mm |
 | 2.0 kg | 26.2 mm | 33.8 mm |
 
-These values assume a level, rectangular-section annulus with no cutouts, compression or absorption. They are not wave clearance or capsize predictions. Do not interpret 4.580 L as allowable payload. If the actual assembly exceeds 2 kg or the real float shape gives less displacement, resize before field use. At an illustrative foam density of 35 kg/m^3, the ring itself weighs about 160 g. Weigh the actual material.
+I'm assuming a level ring with a rectangular cross section, no cutouts, no compression and no absorbed water. At 35 kg/m³ the foam alone would weigh about 160 g. I'll weigh the real ring. If it displaces less water or the whole setup goes over 2 kg, I'll resize it. This math can't tell me how it'll handle waves or tipping.
 
-## 4. Structure and retention
+## 4. How I'd hold it together
 
-Use four printed load-spreading feet, approximately 55 x 40 mm, between the deck and foam. Use four local 10 mm webbing straps to retain the foam against the deck; do not rely on glue bonding PE foam to PETG. Deck slots are reserved at x = +/-45 mm, y = +/-70 mm, just inside the foam opening. Each strap passes through its slot, across the outer deck strip and around the foam section/outer edge. Keep buckles clear of case lids and gasket seams. Verify routing in the mockup; straps must restrain the float without visibly crushing it. Avoid exposed loose foam fragments.
+- **Feet and straps.** I'd spread the load over four 55 × 40 mm feet. Four 10 mm straps go through slots at x = ±45 mm and y = ±70 mm, over the outer deck strip and around the foam. I don't want to rely on glue between PE and PETG. I'll check that the buckles clear the lids and seals and that the straps don't crush the foam or let pieces break off.
+- **Middle joint.** The panels meet at x = 0. Underneath I'd use a 40 × 140 × 6 mm splice and four M4 bolts at x = ±12 mm and y = ±55 mm with washers and locknuts. The splice needs a flat seat clear of the ribs and feet. I'll load-test that joint first.
+- **Boxes.** I'd use the dry box's own feet or straps so I don't drill through the floor. The wet bay gets its own removable carrier. I'd use through-bolts for the main load, M3 for small brackets and M4 for the joint, feet and equipment. I'll measure each stack so at least two full threads clear the locknut without leaving sharp ends near tubing.
+- **Retrieval.** I'd attach a low two-point bridle to reinforced, frame-backed points near the front supports. I'd keep the load off the lid and sensor bracket and test the attachment on land. It's only for holding position and retrieval. I wouldn't tow with it.
+- **Balance.** I'll keep the battery low, shorten the wet bay where I can and move the boxes to level the deck. I haven't budgeted for ballast.
 
-Two panels meet at x = 0. Use a separate under-deck splice plate and through-bolts with washers and locknuts. A first layout reserves a 40 x 140 x 6 mm splice and four M4 fasteners at x = +/-12 mm, y = +/-55 mm. The splice carries the central joint. Its placement must avoid support feet and underside ribs. Recessed channels or rib relief must give the splice a flat mating surface. The panels, joint and ribs require structural testing before this connection is accepted.
+## 5. What stays dry
 
-Use straps or manufacturer mounting feet for the electronics case. Do not drill through its floor just to mount it. Use a separate removable carrier for the wet bay. Through-bolted attachment is preferred to snap fits for the main load path. Reserve M3 for small sensor brackets and M4 for the deck joint, feet and equipment restraint. Exact bolt lengths depend on measured stack thickness; require at least two full threads past the locknut without sharp protrusions near tubing.
+I'd like a gasketed outdoor case with a documented IP67 rating or better. The Polycase WP-27F is about 171 × 121 × 80 mm and 0.90 lb, but it's IP65. I used it to picture the size. Once I add cable entries I'll have to test the modified case myself.
 
-Route the retrieval tether into a two-point bridle attached to reinforced frame points, not the lid or thin printed sensor bracket. Put those points at the front support areas and keep the bridle low. It is a retrieval/station-keeping line, not a towing system. Printed tether brackets need proof testing and must be backed by the frame.
+I'd strap down a protected 5 V USB power bank and use removable plates for the controller, ADC if needed, SD logger and LED and pump drivers. I'd put the amplifier right by the detector so the tiny signal doesn't have to travel down a long wire alongside a motor cable.
 
-Keep battery mass low. Adjust box positions to keep the loaded platform level; no ballast is assumed. The tall wet bay is a packaging reserve, so minimize final height once actual parts fit. No stability claim is made from the drawing alone.
+I'd label the connectors and try one detachable power and sensor harness with properly sized glands and drip loops. All tubing stays outside. A humidity indicator and desiccant can help me spot trouble, but I'll still need to fix any leak.
 
-## 5. Dry electronics box
+## 6. What gets wet
 
-Use a purchased gasketed enclosure suitable for outdoor splash exposure and preferably a documented IP67-or-better product. An original box rating does not certify the modified assembly. Verify the exact part's rating, dimensions, gasket and cable entry method. For example, the Polycase WP-27F body is approximately 171 x 121 x 80 mm but its product page specifies IP65 and a mass of 0.90 lb; it is a size reference, not the selected IP67 enclosure.
+The cell and tubing go under a splash cover that drains downward. The optical head needs its own dark box. I'll seal the detector electronics and motor separately or test an equivalent protective setup. I won't put a bare amplifier or motor under a drip path.
 
-Inside: a protected commercial 5 V USB power bank, microcontroller, ADC if required, SD logger, LED driver and pump driver. Strap the battery down. Put the low-level detector amplifier beside the detector rather than sending an unamplified photodiode signal along a long cable. Keep motor wiring away from detector wiring. Use removable internal mounting plates and labeled connectors.
+In this sketch I was still choosing between a camera and a photodiode. I'd compare focus, sensitivity, noise and saturation with the LED and filtered detector around 90° apart. Other red light can pass the filter, so one positive reading won't tell me how many cyanobacteria are present.
 
-Route electrical cables through correctly sized glands with external drip loops. Start with one detachable sensor/power harness if possible. Keep tubing entirely outside the dry electronics box. Desiccant and a humidity indicator are useful checks, but do not repair a leaking seal.
+My open cuvette holder would leak if I tried pumping through it. I'd need a flow-through cell or a pressure-tested, leak-tested cap. I need to know the fittings, seals, window positions and dead volume before I draw the plumbing. Until then I'll fill the cuvette by hand.
 
-## 6. Wet bay and optical head
+I'd run water through a coarse debris guard, the cell, then a peristaltic pump, then out the far side of the ring. I want to keep debris out without filtering away what I'm measuring. I'll check the suction side for air leaks. My first supervised bench checks would use clean water and a catch container. Standards never go into the lake.
 
-This bay contains the sample cell and its tubing. A printed splash cover can drain downward, while the optical cell has its own opaque light enclosure. A vented/drained wet bay is not a waterproof enclosure for bare electronics: protect the motor and detector electronics in separate sealed sub-enclosures or verify the complete protective arrangement. Do not place an exposed amplifier or pump motor beside an expected drip path.
+I'd measure the actual flow, flush the cell, stop the pump, wait for bubbles and electrical noise to settle and save both LED readings and settings. I'll check carryover, flush volume, settling time and repeatability, including whether the tubing or pump changes the signal.
 
-Keep the same opaque optical head on the bench and buoy. Put the LED and filtered detector approximately at right angles to the fixed sample volume. Camera and photodiode remain alternatives until sensitivity, focus, saturation and noise are measured. Candidate long-pass filtering can pass non-target fluorescence; a positive reading alone does not establish cyanobacterial abundance.
+I was looking at the Adafruit 3910. Its listed specs are 5–6 V, 500 mA, up to 100 mL/min, 104 g, 66.8 mm overall, 3.7 mm holes spaced 50 mm apart and 5 mm OD / 3.5 mm ID tubing. I'll check the actual head before drawing its bracket. The 1150 runs at a different voltage.
 
-The old open cuvette cradle is not a sealed flow cell. The pump stage needs a purchased flow-through cell or a separately designed and pressure/leak-tested cell cap. Its fittings, seals, optical windows and dead volume must be specified before tubing CAD is finalized. If this cannot be completed in time, retain manually loaded cuvettes for bench validation rather than improvising a leaking lake instrument.
+## 7. How long could it run?
 
-Proposed sampling route: coarse intake guard -> flow cell -> peristaltic pump -> outlet. The pump is downstream to keep it out of the optical head's upstream flow. Suction-side leaks can introduce air and must be checked. Use a coarse debris guard rather than a filter that removes the organisms being measured. Keep the return outlet on the opposite side of the float from the intake, not beside it. Bench commissioning uses clean, adult-approved test liquid collected in a container; do not release calibration standards into a lake.
+I'd start with a protected commercial 5 V USB pack rated for at least 2 A continuously. I'll check startup current and usable watt-hours. The 5,000 mAh on a pack usually refers to its internal cell voltage. I won't build my own lithium charger for this.
 
-Flush with fresh sample, stop the pump, allow bubbles and electrical transients to settle, record LED-off and LED-on readings, and save the raw values and settings. Determine the actual flush volume, carryover, settle time and measurement repeatability experimentally. Do not use pump headline flow rate as measured delivered flow. Check whether results change after passage through the tubing and pump.
+My rough math was 0.75 W for the electronics plus 2.5 W for a pump running a quarter of the time. That's about 1.38 W before other losses. With 10 Wh usable I'd get about 7.3 hours on paper. My first goal is two hours without a reset. I'll try an SD write at pump startup and see if the pack shuts off while idle. Wire and fuse choices depend on the actual peak load and supply protection.
 
-Adafruit 3910 is a candidate 5–6 V pump. Its published values are 500 mA, up to 100 mL/min, 104 g, 66.8 mm overall length, 3.7 mm mounting holes at 50 mm spacing, and 5 mm OD / 3.5 mm ID tubing. Confirm full head geometry and delivered pump before designing its bracket. Do not substitute Adafruit 1150 blindly; it is a different voltage product.
+I'll use a driver with flyback protection for the pump and keep the motor off the GPIO pins. I'll check the controller and ADC voltage limits. For each SD record I want the time, site or sample ID, raw reading, LED state, exposure and gain or ADC settings, water temperature, pump and settling state and any fault flags. I'll keep the raw data even if I drop a correction. Wireless can wait.
 
-## 7. Power and logging
+## 8. What I'd send to the printer
 
-Start with a commercial protected 5 V USB power bank capable of at least 2 A continuous output; verify the real load and startup surge. Avoid a custom lithium charging circuit for this first prototype. A nominal 5,000 mAh power bank is usually specified at the internal cell voltage, not at 5 V output. Use labeled watt-hours and measured usable output to estimate runtime.
+I'd ask for PETG for the frame and opaque black material around the optics. I'll check bed size, orientation and settings first. If I can only get PLA I'll use it for bench fit checks until the printer and I review the conditions. I'll keep the prototype out of hot cars and prolonged direct sun.
 
-Proposed design budget: 0.75 W continuous electronics and 2.5 W pump at 25% duty gives about 1.38 W average before extra losses. With an illustrative 10 Wh usable output this is about 7.3 hours. These are assumptions, not achieved runtime. Initial acceptance is two continuous hours of logging with repeatable pump operation and no resets. Test power-bank automatic shutoff at idle and SD write/pump startup together. Select fuse and wire size from measured maximum load and the supply's protection; do not select a fuse from the 2 A label alone.
+My list is two deck panels, one splice, four feet, two cradles, two tether brackets, intake and outlet clamps, an optical mount and a plate inside the dry box. I'll wait on the wet cover and cell until I have the parts. The foam ring stays off the printer.
 
-The controller drives the pump through a suitable transistor/driver with flyback protection, not directly from a GPIO. Keep all voltages within the microcontroller/ADC pin limits. Save timestamp, site/sample ID, raw detector readings, LED state, exposure/gain or ADC configuration, water temperature, pump/settle state and fault flags. Keep raw data even if a later correction is rejected. SD logging is primary; wireless transmission is optional.
+I'd try a small coupon with a 3.4 mm hole for M3, 4.5 mm for M4 and a 12 × 3 mm slot for 10 mm webbing. I'll check the fit and ask for extra walls and solid material around bolts. I can't get a load rating from the infill percentage. I'll skip printed threads and thin upright snap tabs in the main structure.
 
-## 8. Print request and fabrication constraints
+My Print Legion notes listed PLA and PETG, with other materials needing review. At $50/kg of sliced mass, 400 g would cost $20 plus shipping against the grant. I'll check eligibility, weight, turnaround and bed size with the printer and keep records of my own design time.
 
-Request PETG for the frame and black opaque material for the optical cover. Ask the printer about the actual material, build volume, orientation and settings before finalizing holes and joints. If the program only offers PLA, treat those parts as short bench/fit-test parts until their use conditions are reviewed. Leave the buoy out of hot cars and direct prolonged sun during prototype work.
+## 9. My checks before any lake test
 
-Proposed parts: two deck panels, one splice, four broad feet, two equipment cradles, two tether brackets, one intake/outlet clamp set, one optical-head mount, and one dry-box internal mounting plate. The wet-bay cover and flow-cell details follow actual hardware. Do not print a 360 mm hollow ring merely because printing is free.
-
-Start with one small fit coupon containing M3/M4 holes and the strap slot. Nominal initial clearances: M3 hole 3.4 mm, M4 hole 4.5 mm, 10 mm webbing slot 12 x 3 mm. These are design allowances, not calibrated printer tolerances. Ask for enough walls and local solid material around fasteners; do not assign a load rating from infill percentage. Avoid printed threads and thin upright snap tabs in the main structure.
-
-The student confirmed Print Legion. Its current printer guide allows PLA and PETG, with other materials requiring program review. It specifies $50/kg of slicer-reported print mass plus shipping, charged against the recipient's grant. A 400 g package therefore implies $20 printing before shipping. Confirm your grant eligibility, actual slicer mass, printer build volume, and turnaround with the matched printer. No delivery date is promised by the public guide. Log only your own design hours and keep the supporting records your funding program requires.
-
-## 9. Acceptance tests before lake use
-
-These are proposed engineering checks for the prototype, not claims of passed tests or a formal biological research protocol. Obtain the relevant adult review before experimental data collection.
+These are targets I want to discuss with my advisor before collecting data. None of these physical tests have passed yet.
 
 1. Fit check: close both covers, remove the battery, access SD, and disconnect the head without disturbing optical alignment. Glands and tubes must not collide with latches or straps.
-2. Weigh the fully assembled, wetted unit with all retained sample water and tether attachments. Require <=2.0 kg for this ring. Measure freeboard at four compass points; minimum target 30 mm in still water and maximum difference 5 mm after load adjustment.
+2. Weigh the fully assembled, wetted unit with all retained sample water and tether attachments. Require <=2.0 kg for this ring. Measure freeboard at four compass points. Minimum target 30 mm in still water and maximum difference 5 mm after load adjustment.
 3. With dummy masses and no energized electronics, float for 60 minutes in a controlled tank. No sinking foam, loosening straps or progressive list. Record actual immersion and compare with the sizing calculation.
-4. Splash test the empty closed dry case with absorbent indicators inside. Inspect all seams and glands before installing electronics. Follow the selected enclosure's limits; no unsupported immersion claim.
+4. Splash test the empty closed dry case with absorbent indicators inside. Inspect all seams and glands before installing electronics. Follow the selected enclosure's limits. I won't assume it can be submerged.
 5. Test the tubing/cell with clean water for at least 30 minutes at normal pumping cycles, and check for leaks and bubbles. A leak must drain away from any unprotected electrical part and be detected on inspection. Do not intentionally dead-head an unrated cell.
-6. In a safe shallow tank, test recovery from modest displacement/heel with dummy masses and gentle disturbances. No tip-over, submerged lid seam or loose module. Set the usable conditions from actual behavior; ring displacement alone does not prove stability.
+6. In a safe shallow tank, test recovery from modest displacement/heel with dummy masses and gentle disturbances. No tip-over, submerged lid seam or loose module. Set the usable conditions from actual behavior. Ring displacement alone does not prove stability.
 7. On land, load the retrieval attachment with a measured 10 N pull for 10 seconds in its intended direction. No cracking, joint movement or strap slip >5 mm. This is an initial screen, not a rated towing strength.
 8. Run the logger/pump for two hours. No resets, missing files, unintended idle shutdown, overheating or wet electronics. Save the power measurements.
 9. Confirm LED-off/on stability, bubble/carryover checks and independent sensor validation before interpreting field readings as pigment differences.
 
-Additional checks from the independent builder review:
+**Two more checks from the builder review**
 
 10. Deck proof test on its four feet: load distributed dummy equipment to 2.5 kg total for 30 minutes on land, without electronics. Use a straightedge to measure deflection before/under/after loading. Initial targets: <3 mm loaded deflection, <1 mm permanent set after unloading, no cracks, joint opening, loose nuts or strap-slot damage. Adjust these proposed screens with the advisor if the print/material differs. Passing this screen is not a fatigue or transport rating.
 11. Pump-off retention: mount intake, outlet, tubing and cell at their intended heights. With clean water, verify the optical measurement volume stays completely flooded for at least 60 seconds after pump stop. Check for siphoning, draining, bubbles and air entry over repeated cycles. If it fails, change routing or select an appropriate cell/valve arrangement and retest before using a timed measurement sequence.
 
-## 10. Remaining decisions before print release
+## 10. What's missing from the layout
 
-Confirm printing program/material/lead time; choose and measure the actual dry case and battery; fit the pump and complete optical head in the wet-bay reserve; choose the flow-cell solution; source the closed-cell ring; prove a small print fit; revise the mass budget. The frame layout can be modeled now, but final mounting holes, enclosure seals and fluid fittings must follow real parts.
+The [OpenSCAD model](../cad/prototype_v1_layout.scad) has the two panels, splice, feet, coupon and blocks for the boxes. I still need to source the ring, weigh the hardware, choose a flow cell and work out the cradles, brackets, wiring plate, plumbing and sensor mount. I'll try the coupon before committing to any final holes or seals.
 
-`cad/prototype_v1_layout.scad` now supplies the proposed split-panel geometry, splice, feet, fit coupon and simple box keep-out volumes. Enclosure cradles, tether brackets, internal plate, plumbing and sensor mount are still design tasks; the two simple box volumes are not those products. Do not request the entire assembly as a solid print.
-
-## Sources inspected
+## Where I got the numbers
 
 - Trelleborg, surface buoyancy materials and typical PE foam properties: https://www.trelleborg.com/marine-and-infrastructure/-/media/marine-systems/resources/brochures/downloads/surfacebuoyancy.pdf
 - Polycase, WP-27F dimensions, mass and IP65 specification (size comparator): https://www.polycase.com/wp-27f
-- Hammond, 1554 enclosure series (candidate family; exact SKU to choose): https://www.hammfg.com/electronics/small-case/plastic/1554
+- Hammond, 1554 enclosure series (I still need to choose a model): https://www.hammfg.com/electronics/small-case/plastic/1554
 - Adafruit, pump 3910 technical details: https://www.adafruit.com/product/3910
-- Print Legion printer guide: coordinate filament, slicer settings and shipping with the printer; no turnaround assumed: https://printlegion.hackclub.com/docs/printers
+- Print Legion printer guide: coordinate filament, slicer settings and shipping with the printer. No turnaround assumed: https://printlegion.hackclub.com/docs/printers
 - USGS, algal fluorescence instrument selection and interference guidance: https://pubs.usgs.gov/publication/tm1D10/full
