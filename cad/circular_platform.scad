@@ -1,4 +1,4 @@
-// Concept based on student's circular-float sketch, 2026-11-29.
+// My November 29, 2026 sketch with four spokes and a sensor in the middle.
 // Units mm. Layout study only: not verified for fabrication or flotation.
 // Select "assembly", "carrier", or "quadrant". Foam is purchased material.
 part = "assembly";

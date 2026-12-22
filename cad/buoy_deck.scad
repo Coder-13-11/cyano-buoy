@@ -1,4 +1,4 @@
-// First-pass portable twin-float deck. Units: mm.
+// My first deck idea used two floats. Dimensions in mm.
 // Select: "deck", "strap", "assembly". Float shapes are fit references only.
 part = "deck";
 $fn = 48;
