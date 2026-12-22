@@ -1,18 +1,26 @@
 # Cyno Buoy
 
-**Cyano V1** is the USB-powered bench reader for Cyno Buoy. The first thing I want to find out is how much the reading changes when I take out a cuvette and put it back. If moving the same sample changes the reading as much as changing the sample, there's no point putting the sensor on a buoy yet.
+I started out sketching a buoy that could take its own water samples. Somehow the first thing I need to figure out is whether I can put a tiny glass cuvette back in the same spot twice.
+
+If I take the same sample out, put it back in and get a totally different number, how am I supposed to tell whether two spots on a lake are actually different?
+
+So for now I'm building **Cyano V1**, a little USB reader that sits on my desk. I want to see how small a change in phycocyanin fluorescence I can pick up consistently. The float can wait.
 
 ![FreeCAD assembly with the hood hidden, showing the cuvette on the left and USB opening on the right](docs/screenshots/assembly-window.jpg)
 
 [Full assembly STEP](cad/reader/Reader-with-electronics.step) · [FreeCAD source](cad/reader/CyanoV1.FCStd) · [Bill of materials](BOM.csv) · [Original A1 estimate](docs/A1-estimate.csv) · [Journal](JOURNAL.md) · [Drill file](hardware/cyano/gerbers/cyano.drl) · [Build notes](docs/build.md) · [Firmware](firmware/main.py)
 
-The case measures 78×54×57.4 mm with the hood on. The CAD uses simplified shapes for the electronics. I still need to print the parts, solder the board and measure the response to a known phycocyanin reference.
+I ordered the A1 board. The next big question is whether everything actually fits. The original case is 78 × 54 × 57.4 mm with the hood on. Those blocks in the CAD stand in for the electronics, so I'm checking the real USB plug, wires and cuvette cap before I stick anything down.
+
+The parts list is a budget snapshot. I already have the XIAO and USB cable. The [build notes](docs/build.md) explain why the earlier estimate was different.
 
 ## Why the detector faces sideways
 
-The main reason it faces sideways is because a yellow LED shines into a square glass cuvette. The BPW34 photodiode looks through the adjacent window, at 90° to the beam. That keeps it out of the direct beam. A 630 nm longpass filter sits between the glass and the detector to reduce the amount of yellow light that gets through.
+I put the BPW34 photodiode around the corner from the amber LED. The LED shines through one side of the cuvette and the detector looks in through the next side, 90° away. There's a 630 nm longpass filter in front of the detector to cut down the light coming straight from the LED.
 
-The reader takes one measurement with the LED off and another with it on. Subtracting the two helps with eliminating background light, but scattered LED light can still show up in the difference. That's why the [first checks](docs/build.md#first-readings) start with the detector covered and then a blank. The result is a voltage change in millivolts. It can't establish toxin levels or water safety.
+I take a reading with the LED off, turn it on and subtract the first reading from the second. The annoying part is that scattered LED light also disappears when I switch the LED off. That means it can sneak into the difference right along with the fluorescence.
+
+That's why [my first two checks](docs/build.md#first-readings) are a covered detector and a blank. For now all I get is a change in millivolts. I can't tell which species are in the water, whether there are toxins or whether it's safe.
 
 ## Inside the reader
 
@@ -26,22 +34,24 @@ The reader takes one measurement with the LED off and another with it on. Subtra
 ### A1 board
 
 ![KiCad PCB Editor showing the A1 carrier, copper tracks and module outlines](docs/screenshots/pcb-window.jpg)
-The XIAO RP2040 and ADS1115 sit on insulating pads. The two rows of holes in the middle are for short wires. Their order differs from the module headers, so soldering the modules straight into those rows would connect the wrong pins.
+
+The two rows of holes in the middle look just like spots for headers. **The pin order is different.** I'm mounting the XIAO RP2040 and ADS1115 on insulating pads and wiring each pin by name. Soldering the modules straight into those holes would put the wrong signals together.
 
 ### Signal path
 
 ![KiCad Schematic Editor showing the photodiode amplifier, module connections and LED switch](docs/screenshots/schematic-window.jpg)
-One half of the MCP6002 buffers a reference near 0.595 V. The other half converts photodiode current into a voltage. The ADS1115 measures the difference between that output on A0 and the reference on A1.
+
+I'm using both halves of the MCP6002. One holds the reference near 0.595 V and the other turns the photodiode current into a voltage. The ADS1115 compares that signal on A0 with the reference on A1.
 
 [Schematic](hardware/cyano/cyano.kicad_sch) · [Pin connections](hardware/cyano/connections.csv) · [Board checks](hardware/cyano/README.md)
 
-### Steps for First Run
+## How I plan to take the first reading
 
-1. Ill Follow the [assembly and power checks](docs/build.md#assemble-it). Will keep the detector covered for the first run.
-2. Copy [main.py](firmware/main.py) onto a XIAO RP2040 running MicroPython. Connect over USB, open a serial console and reset the board.
-3. When the CSV header appears, type `covered_01` and press Enter. The program waits for a run ID without printing a prompt.
-4. Save the output. If any row has `clip=1` or the run stops early, set the whole run aside. For a complete run, use the median of the 12 `delta_mV` values.
+1. I'll go through the [assembly and power checks](docs/build.md#assemble-it) and keep the detector covered.
+2. I'll put [main.py](firmware/main.py) on the XIAO RP2040 running MicroPython, open a USB serial console and reset the board.
+3. As soon as the CSV header shows up, I'll type `covered_01` and hit Enter. There's no visible prompt, so it can look like the board froze.
+4. I'll save the whole run, including the header. If I see `clip=1` or the run ends early, I'll set it aside. Otherwise I use the median of the 12 `delta_mV` values as one reading.
 
-These compare the schematic with the pad list, check the exported copper and drills, and simulate the ADC. They can't measure light leaks or sensitivity.
+I keep the [software and board checks](hardware/cyano/README.md#checks-i-can-run-from-the-repo-root) with the wiring notes. I'll still need the real reader to check light leaks, noise and sensitivity.
 
-[Build log](docs/BUILD_LOG.md) · [Enclosure source](cad/reader/build.py) · [Onshape](https://cad.onshape.com/documents/fa26c5fcbf3aa036ca43b9e7/w/6e625fb1fb1a4170f8710907/e/12e081facb7c92317ee7116d) · [Earlier float sketches](archive/float)
+[Build log](docs/BUILD_LOG.md) · [Enclosure source](cad/reader/build.py) · [Onshape](https://cad.onshape.com/documents/fa26c5fcbf3aa036ca43b9e7/w/6e625fb1fb1a4170f8710907/e/12e081facb7c92317ee7116d) · [Earlier float sketches](archive/float) · [Credits](CREDITS.md)
